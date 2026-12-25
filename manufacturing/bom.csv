@@ -1,0 +1,35 @@
+Reference,Qty,Value,Manufacturer part / spec,Package,Fit,KiCad footprint,Supplier lead (NOT stock-checked),Unit cost INR,Stock evidence,ETA to PIN code,Check date,Notes
+C1,1,470u 16V,470 uF 16 V low-ESR,"D10 mm, 5 mm pitch",Fit,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,,,,,,Check diameter and pitch
+C2 C4 C6 C7 C8 C9 C10 C11 C16,9,100n 50V,100 nF 50 V ceramic,"Radial, 5.08 mm pitch",Fit,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,,
+C3,1,470u 25V,470 uF 25 V low-ESR,"D10 mm, 5 mm pitch",Fit,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,,,,,,Check diameter and pitch
+D1,1,1N4744A,1N4744A 15 V 1 W zener,DO-41,Fit,Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal,,,,,,
+F1 F2,2,T2A 5x20,5x20 mm glass fuse T2A,5x20 mm,Fit,Fuse:Fuseholder_Littelfuse_100_series_5x20mm,https://quartzcomponents.com/products/2a-glass-fuse-5x20mm,,,,,Buy spares. Clips listed separately
+J1 J2 J7 J8 J9 J10 J12 J14,8,connector,"Phoenix MKDS 1,5/2-5,08 or KF301-2P 5.08 mm",2-pole screw terminal,Fit,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",https://aws.robu.in/?p=501266,,,,,"Check the exact part on the 1:1 print; must be the fixed, not pluggable, type"
+Q1,1,IRF5305,Infineon IRF5305PBF,TO-220,Fit,Package_TO_SOT_THT:TO-220-3_Vertical,https://zbotic.in/product/irf5305-mosfet-55v-31a-p-channel-hexfet-power-mosfet-to-220-package/,,,,,"Alternative: IRF9540N, same pinout"
+R1 R2 R3 R4 R9 R10 R11 R12 R13 R18,10,10k,10k 1% 1/4W metal film,"Axial, 7.62 mm",Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+C5,1,100u 16V,100 uF 16 V,"D6.3 mm, 2.5 mm pitch",Fit,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,,,,,,
+J18,1,connector,JST B2B-XH-A,2.5 mm XH,DNP,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,,,,,Alternative to J12
+JP1,1,connector,"1x02 pin header, 2.54 mm",,Fit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,,,,,
+R14,1,1k,1k 1% 1/4W,"Axial, 7.62 mm",Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+U1,1,DOIT ESP32 DEVKIT V1 (30-pin),"DOIT ESP32 DEVKIT V1, 30-pin, ESP-WROOM-32",Module,Fit,cosplay:DOIT_ESP32_DEVKIT_V1_30P_DualRow,,,,,,Measure row spacing before ordering boards
+C12 C13 C14 C15,4,470u 10V,470 uF 10 V low-ESR,"D8 mm, 3.5 mm pitch",DNP,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,,,Fit after inrush test
+F3 F4 F5 F6,4,1.1A PTC,Bourns MF-R110,"Radial, 5.1 mm pitch",Fit,Fuse:Fuse_Bourns_MF-RHT100,https://www.digikey.in/en/products/detail/bourns-inc/MF-R110/259970,,,,,Or fit a wire link
+J3 J4 J5 J6 J11,5,connector,"Phoenix MKDS 1,5/3-5,08 or KF301-3P 5.08 mm",3-pole screw terminal,Fit,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",https://aws.robu.in/?p=528837,,,,,"Check the exact part on the 1:1 print; must be the fixed, not pluggable, type"
+R5 R6 R7 R8,4,330,330R 1% 1/4W,"Axial, 7.62 mm",Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+U2,1,SN74HCT125N,TI SN74HCT125N,PDIP-14,Fit,Package_DIP:DIP-14_W7.62mm_Socket,https://robu.in/product/sn74hct125n-texas-instruments-buffer-74hct125-4-5-v-to-5-5-v-dip-14/,,,,,Buy a spare. Do not substitute 74HC125
+D2 D3 D4 D5,4,UF4007,UF4007,DO-41,DNP,Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal,,,,,,Optional flyback diode
+U3,1,ULN2803A,ST ULN2803A,PDIP-18,Fit,Package_DIP:DIP-18_W7.62mm_Socket,https://electronicscomp.com/uln2803-ic,,,,,"Buy a spare. Must be DIP, not SOIC"
+C17,1,470u 16V,470 uF 16 V low-ESR,"D10 mm, 5 mm pitch",DNP,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,,,,,,Check diameter and pitch
+J13,1,connector,"1x03 pin header, 2.54 mm",,Fit,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,,,
+J15,1,connector,"1x05 pin header, 2.54 mm",,Fit,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,,,,,,
+J16,1,connector,"1x04 pin header, 2.54 mm",,Fit,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,,,,,
+J17,1,connector,"1x06 pin header, 2.54 mm",,Fit,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,,,,,,
+R15 R16,2,4.7k,4.7k 1% 1/4W,"Axial, 7.62 mm",DNP,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,Fit only if no I2C module has pull-ups
+R17,1,220,220R 1% 1/4W,"Axial, 7.62 mm",Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+F1 F2 (holders),4,fuse clip,Littelfuse 100-series style 5x20 mm PCB clip,2 per fuse,Fit,,https://quartzcomponents.com/products/fuse-holder-5x20mm,,,,,Linked part is a holder; confirm it fits the footprint
+U1 (sockets),2,1x15 female header,"2.54 mm, 8.5 mm tall",,Fit,,,,,,,"Fit one right-hand row only, to match the module"
+U2 (socket),1,DIP-14 socket,7.62 mm,,Fit,,,,,,,
+U3 (socket),1,DIP-18 socket,7.62 mm,,Fit,,,,,,,
+S1 (off board),1,rail selector,"SPDT centre-off, break-before-make, 3 A DC or more",Panel,Fit,,,,,,,"Wires to J11, common to VLOAD"
+S2 (off board),1,run switch,Maintained toggle,Panel,Fit,,,,,,,Wires to J12
+H1-H4,4,mounting,M3 standoff + screw,,Fit,,,,,,,
