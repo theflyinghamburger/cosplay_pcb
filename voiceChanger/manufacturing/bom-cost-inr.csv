@@ -1,0 +1,31 @@
+Reference,Item,Qty needed,Shop,Link,Price per pack INR excl GST,Pieces per pack,Packs to order,Cost of parts used INR incl GST,Checkout cost INR incl GST,Evidence (2026-12-28),Notes
+U1,"ESP32-C3 SuperMini HW-466AB, unsoldered",1,Sharvi,https://sharvielectronics.com/product/esp32-c3-super-mini-development-board-hw-466ab-unsoldered-header/,253.63,1,1,299.28,299.28,"Live page, in stock",Measure before ordering boards
+U1 J3 sockets,"1x16 female header, cut to size",2,Sharvi,https://sharvielectronics.com/product/16x1-16pin-female-berg-strip-break-away-header-straight-2-54mm-pitch/,10.36,1,5,24.45,61.12,"Live page, in stock",Each strip gives one 1x8 and one 1x7. 8 mm tall; BOM asks for 8.5 mm
+AMP,MAX98357 I2S 3 W amplifier module,1,ElectronComponents,https://www.electroncomponents.com/max98357-i2s-3w-class-d-audio-amplifier-module,116.00,1,1,136.88,136.88,"Live page, in stock","Listing does not say A version: confirm, with pin order"
+MIC,INMP441 I2S microphone module,1,Robu,https://robu.in/product/inmp441-mems-high-precision-omnidirectional-microphone-module-i2s/,109.32,1,1,129.00,129.00,"Search result, listed in stock; not opened",Search showed both Rs 117 and Rs 129; higher used
+SPK,"Speaker 4 ohm 3 W, 2 inch (53 mm)",1,ElectronicSpices,https://electronicspices.com/product/2-inch-4%CF%89-ohm-3w-power-audio-woofer-speaker,58.47,1,1,69.00,69.00,"Live page, in stock",3 W as requested. 4 ohm: no 3 ohm 3 W found
+J2,JST B6B-PH-K-S,1,Spectra,https://spectra.in/jst-b6b-ph-k-s-ph-series-6-pin-2mm-pitch-relimate-male-straight-connector,3.38,1,1,3.99,3.99,"Live page, in stock",
+J4,JST B2B-PH-K-S,1,Spectra,https://spectra.in/jst-b2b-ph-k-s-ph-series-2-pin-2mm-pitch-relimate-male-straight-connector,2.05,1,1,2.42,2.42,"Live page, in stock",
+W1 pigtail,"6-pin PH 2.0 female, pre-wired 28 cm",1,DNA Technology,https://www.dnatechindia.com/6-pin-jst-ph-2-mm-female-relimate-connector.html,16.20,1,1,19.12,19.12,"Live page, in stock",Check pin order
+W1 cable,"Slim Cat6 cable, 1 m, plus inline plug",1,ESTIMATE,,84.75,1,1,100.00,100.00,No listing: estimate,
+W2,"2-pin PH 2.0 male/female wired pairs, pack of 5",1,ElectronicSpices,https://electronicspices.com/product/2-pin-ph-jst-wire-connector-2-0-pitch-male-and-female-pair-jack-socket-cable-connector-pack-of-5,33.05,5,1,7.80,39.00,"Live page, in stock",
+S1,12 mm momentary push button,1,ElectronicsComp,https://www.electronicscomp.com/black-pbs-11b-12mm-2pin-momentary-self-reset-round-plastic-push-button-switch,16.00,1,1,18.88,18.88,"Live page, in stock",
+JP1,"1x40 male header, cut to size",1,Sharvi,https://sharvielectronics.com/product/1x40-40-pin-straight-breakaway-male-header-11mm-height-red-2-54mm-pitch/,11.95,1,1,14.10,14.10,"Live page, in stock",
+JP1 shunt,"2.54 mm jumper cap, tall",1,Sharvi,https://sharvielectronics.com/product/jumper-cap-with-lengthened-2-54mm-pitch-black/,3.86,1,10,4.55,45.55,"Live page, in stock",
+C1,"220 uF 16 V 105C, 6x11 mm",1,Sharvi,https://sharvielectronics.com/product/220uf-16v-electrolytic-capacitor-105c-6x11-mm-samwha/,3.67,1,5,4.33,21.65,"Live page, in stock","Low-ESR not stated; 2 mm leads, spread to 2.5 mm"
+C2 C3,"100 nF 50 V ceramic, 5.08 mm",2,Sharvi,https://sharvielectronics.com/product/ct4-0805y104m500-0-1uf-50v-multilayer-ceramic-capacitor-with-%c2%b15-tolerance-5-08mm-pitch/,1.84,1,10,4.34,21.71,"Live page, in stock",
+C4,"10 uF 50 V ceramic, 1206 SMD, pack of 10",1,ElectronComponents,https://www.electroncomponents.com/10uf-50v-1206-10mf-ceramic-capacitor-smd,8.00,10,1,0.94,9.44,"Live page, in stock","Surface-mount: solder a short lead offcut in each hole, then the chip flat between them. Leaded ones were only at DigiKey, Rs 100"
+R3 R4,"33 ohm 1/4 W axial, 5 %",2,Sharvi,https://sharvielectronics.com/product/33-ohm-1-4-watt-resistor-5-tolerance/,0.73,1,10,1.72,8.61,"Live page, in stock","5 %, BOM says 1 %"
+R2,"100k 1/4 W axial, 5 %",1,Sharvi,https://sharvielectronics.com/product/100k-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,0.53,5.31,"Live page, in stock",
+W3 cable,USB cable rated 3 A or more,1,Your own,,0.00,1,1,0.00,0.00,"Live page, in stock",Reuse one; its far end gets cut off. Confirm the 3 A rating
+W3 fuse holder,Inline 5x20 mm fuse holder with wires,1,Sharvi,https://sharvielectronics.com/product/inline-fuse-holder-with-wires-5x20mm-fuse-5a-230v/,18.00,1,1,21.24,21.24,"Live page, in stock",Confirm DC rating
+W3 fuse,5x20 mm glass fuse 2 A slow,1,Sharvi,https://sharvielectronics.com/product/protectron-2a-250v-glass-fuse-slow-blow-5x20mm/,9.89,1,3,11.67,35.01,"Live page, in stock",
+W3 polarity,1N5822 3 A Schottky diode,1,Sharvi,https://sharvielectronics.com/product/mic-1n5822-schottky-rectifier-diode-do-27-package/,10.22,1,5,12.06,60.30,"Live page, in stock",Drops about 0.4 V
+W3 keyed plug,XT30 female plug,1,Sharvi,https://sharvielectronics.com/product/xt30-female-connector-2/,24.90,1,1,29.38,29.38,"Live page, in stock",
+W3 keyed socket,XT30 male plug,1,Sharvi,https://sharvielectronics.com/product/xt30-male-connector/,24.90,1,1,29.38,29.38,"Live page, in stock",
+H1 H2,"M2x6 pan head machine screw, stainless",2,Sharvi,https://sharvielectronics.com/product/m2x6mm-phillips-head-mounting-bolt-stainless-steel/,3.85,1,15,9.09,68.14,"Live page, in stock",
+Lid and mic holder,"M2x8 pan head machine screw, stainless",4,Sharvi,https://sharvielectronics.com/product/m2x8mm-phillips-head-mounting-bolt-stainless-steel/,3.85,1,15,18.17,68.14,"Live page, in stock",
+Inserts,M2x3 brass heat-set insert,6,Sharvi,https://sharvielectronics.com/product/m2x3-mm-brass-heat-set-threaded-round-insert-nut/,2.85,1,10,20.18,33.63,"Live page, in stock",Shop does not state the outside diameter: measure before printing (3.2 mm holes assume about 3.5 mm)
+Mic cable ties,"100 mm cable ties, pack of 10",2,ElectronComponents,https://www.electroncomponents.com/Cable-Tie-100mm-White,5.00,10,1,1.18,5.90,"Live page, in stock",
+Mic foam,"Lavalier mic foam, pack of 2",1,Amazon.in,https://www.amazon.in/Careflection-Microphone-Windscreens-Lavalier-Type/dp/B0BRVN1CCL,160.17,2,1,94.50,189.00,Search result; stock not confirmed,Cut a 14 mm disc from the foam
+TOTAL,,,,,,,,1088.19,1545.20,,"Excludes shipping, PCB and DNP parts"

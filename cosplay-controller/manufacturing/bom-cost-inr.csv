@@ -1,0 +1,35 @@
+Reference,Item,Qty needed,Shop,Link,Price per pack INR excl GST,Pieces per pack,Packs to order,Cost of parts used INR incl GST,Checkout cost INR incl GST,Evidence (2026-12-28),Notes
+U1,DOIT ESP32 DevKit V1,1,techiesms,https://techiesms.com/product/esp32-development-board-doit-devkit-v1/,343.22,1,1,405.00,405.00,"Live page, in stock",Measure row spacing before ordering boards
+U1 sockets,1x15 female header,2,Sharvi,https://sharvielectronics.com/product/15x1-15pin-female-berg-strip-break-away-header-straight-2-54mm-pitch/,16.86,1,2,39.79,39.79,"Live page, in stock",8 mm tall; BOM asks for 8.5 mm
+U2,SN74AHCT125N DIP-14,1,Robu,https://robu.in/product/sn74ahct125n-texas-instruments-8ma-1-4-5v5-5v-8ma-4-dip-14-buffers-drivers-receivers-transceivers-rohs/,68.64,1,1,81.00,81.00,"Search result, listed in stock; not opened",AHCT in place of HCT: same pinout and 5 V TTL input levels
+U2 socket,DIP-14 socket,1,ElectronicsComp,https://www.electronicscomp.com/14-pin-machined-ic-base,8.00,1,1,9.44,9.44,"Live page, in stock",
+U3,ULN2803 DIP-18,1,ElectronicsComp,https://www.electronicscomp.com/uln2803-ic,15.00,1,1,17.70,17.70,"Live page, in stock",
+U3 socket,DIP-18 socket,1,Sharvi,https://sharvielectronics.com/product/18-pin-machined-ic-base-round-holes/,10.00,1,1,11.80,11.80,"Live page, in stock",
+Q1,IRF5305 TO-220,1,ElectronicsComp,https://www.electronicscomp.com/irf5305-55v-31a-p-channel-power-mosfet-india,69.00,1,1,81.42,81.42,"Live page, in stock",
+D1,1N4744A 15 V 1 W zener,1,Sharvi,https://sharvielectronics.com/product/1n4744a-15v-1watt-zener-diode-d0-7-package/,2.96,1,5,3.49,17.46,"Live page, in stock","Listed as DO-7, BOM says DO-41: check lead and body fit"
+D6,"1.5KE6.8A one-way TVS diode, DO-201",1,Robu,https://robu.in/product/1-5ke6-8a-littelfuse-1-5ke6-8a-tvs-diode-1-5kw-6-8v-do-201/,72.88,1,1,86.00,86.00,"Search result, listed in stock; not opened","Bulkier than the P6KE6.8A in the BOM: stand it upright, body over the GND hole, band up, sleeve the long lead. Search also showed Rs 28. Never fit a two-way CA type here"
+D7,3 mm red LED,1,Sharvi,https://sharvielectronics.com/product/3mm-red-led-diffused/,1.80,1,10,2.12,21.24,"Live page, in stock",
+F1,5x20 mm glass fuse 5 A slow,1,Sharvi,https://sharvielectronics.com/product/protectron-5a-250v-glass-fuse-slow-blow-5x20mm/,9.89,1,3,11.67,35.01,"Live page, in stock",Minimum order gives 2 spares
+F2,5x20 mm glass fuse 2 A slow,1,Sharvi,https://sharvielectronics.com/product/protectron-2a-250v-glass-fuse-slow-blow-5x20mm/,9.89,1,3,11.67,35.01,"Live page, in stock",Minimum order gives 2 spares
+F1 F2 clips,ST-G520 5x20 mm PCB fuse clip,4,Sharvi,https://sharvielectronics.com/product/st-g520-pcb-mount-fuse-clip-for-5x20-mm/,6.85,1,4,32.33,32.33,"Live page, in stock",Check against 1:1 print
+F3 F4,RUEF110 1.1 A 30 V PTC,2,ElectronicsComp,https://www.electronicscomp.com/ruef110-30v-1.1a-tyco-raychem-pptc-resettable-fuse,8.50,1,2,20.06,20.06,"Live page, in stock","In place of MF-R110: same 1.1 A hold, 5.1 mm pitch"
+J1 J7 J8 J9 J10 J12,KF301-2P 5.08 mm terminal,6,Sharvi,https://sharvielectronics.com/product/kf301-2-pin-5-08mm-pitch-plug-in-screw-terminal-block-connector/,9.25,1,6,65.49,65.49,"Live page, in stock",Listing title says plug-in: confirm it is the fixed type
+J3 J4 J5 J6,KF301-3P 5.08 mm terminal,4,Sharvi,https://sharvielectronics.com/product/kf301-3-pin-screw-terminal-blue-5-08mm-pitch/,12.59,1,4,59.42,59.42,"Live page, in stock",Confirm it is the fixed type
+J2,Amass XT30PW-M,1,Evelta,https://evelta.com/amass-xt30pw-f-xt30pw-m-connector-plug-male-female/,35.00,1,1,41.30,41.30,"Live page, in stock",Select the -M (male) option
+W1,XT30 female plug,1,Sharvi,https://sharvielectronics.com/product/xt30-female-connector-2/,24.90,1,1,29.38,29.38,"Live page, in stock",Skip if the battery already has one
+JP1 J13 J15 J16 J17,"1x40 male header, cut to size",1,Sharvi,https://sharvielectronics.com/product/1x40-40-pin-straight-breakaway-male-header-11mm-height-red-2-54mm-pitch/,11.95,1,1,14.10,14.10,"Live page, in stock",23 pins cut from one strip
+JP1 shunt,2.54 mm jumper cap,1,Sharvi,https://sharvielectronics.com/product/jumper-cap-2-54-mm-pitch-black/,0.88,1,15,1.04,15.58,"Live page, in stock",2 A rating not stated by the shop
+C1,"470 uF 16 V 105C, 8x12 mm",1,Sharvi,https://sharvielectronics.com/product/470uf-16v-electrolytic-capacitor-105c-8x12mm-jwco/,2.75,1,10,3.24,32.45,"Live page, in stock","Low-ESR not stated; 5 mm leads, bend to 3.5 mm"
+C3,"220 uF 35 V 105C YMIN, 8x12.5 mm",1,Sharvi,https://sharvielectronics.com/product/220uf-35v-electrolytic-capacitor-105c-8x12mm-ymin/,5.50,1,3,6.49,19.47,"Live page, in stock",Low-ESR not stated
+C5,100 uF 16 V,1,Sharvi,https://sharvielectronics.com/product/100uf-16v-electrolytic-capacitor/,4.92,1,5,5.81,29.03,"Live page, in stock","2 mm leads, spread to 2.5 mm"
+C2 C4 C6-C11 C16,"100 nF 50 V ceramic, 5.08 mm",9,Sharvi,https://sharvielectronics.com/product/ct4-0805y104m500-0-1uf-50v-multilayer-ceramic-capacitor-with-%c2%b15-tolerance-5-08mm-pitch/,1.84,1,10,19.54,21.71,"Live page, in stock",
+R1-R4 R9-R13 R18,"10k 1/4 W axial, 5 %",10,Sharvi,https://sharvielectronics.com/product/10k-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,5.31,5.31,"Live page, in stock",
+R14,"1k 1/4 W axial, 5 %",1,Sharvi,https://sharvielectronics.com/product/1k-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,0.53,5.31,"Live page, in stock","5 %, BOM says 1 %"
+R5-R8,"330 ohm 1/4 W axial, 5 %",4,Sharvi,https://sharvielectronics.com/product/330-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,2.12,5.31,"Live page, in stock","5 %, BOM says 1 %"
+R17,"220 ohm 1/4 W axial, 5 %",1,Sharvi,https://sharvielectronics.com/product/220-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,0.53,5.31,"Live page, in stock",
+R19,"4.7k 1/4 W axial, 5 %",1,Sharvi,https://sharvielectronics.com/product/4-7k-ohm-1-4-watt-resistor-5-tolerance/,0.45,1,10,0.53,5.31,"Live page, in stock",
+S1,SPDT toggle switch,1,Sharvi,https://sharvielectronics.com/product/spdt-on-off-toggle-switch/,18.00,1,1,21.24,21.24,"Live page, in stock",
+H1-H4,M3x6 nylon machine screw,4,Sharvi,https://sharvielectronics.com/product/m3x6mm-nylon-bolt-with-ch-head/,2.41,1,20,11.38,56.88,"Live page, in stock",Board to case
+Case lid,"M3x8 machine screw, stainless",2,Sharvi,https://sharvielectronics.com/product/m3x8-ss-mounting-screw/,2.87,1,2,6.77,6.77,"Live page, in stock",Was missing from the BOM
+Inserts,M3x4 brass heat-set insert,6,Sharvi,https://sharvielectronics.com/product/m3x4-mm-brass-heat-set-threaded-round-insert-nut/,2.93,1,10,20.74,34.57,"Live page, in stock","4.3 mm outside, for 4.0 mm printed holes"
+TOTAL,,,,,,,,1128.48,1367.21,,"Excludes shipping, PCB and DNP parts"

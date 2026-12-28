@@ -19,7 +19,7 @@ FLOOR = 2.4
 LID = 2.4
 HEADROOM = 24.0      # board top to lid. Q1 is the tallest known part, 19 mm
 FIT = 0.3            # gap between lid and base; raise it if the lid is tight
-SCREW_PILOT = 2.6    # M3 screw straight into plastic. Use 4.0 for heat-set inserts
+INSERT_HOLE = 4.0    # for M3 x 4 mm brass heat-set inserts, about 4.3 mm outside: measure yours
 SCREW_CLEAR = 3.4
 
 # ---- From the PCB ----
@@ -58,9 +58,9 @@ def make_base():
         side = X0 - 1 if x < PCB_W / 2 else X1 + 1           # fill the corner behind the post
         p += box(min(x, side), max(x, side), y - 3.5, Y1 + 1, FLOOR - 0.5, RIM)
     for x, y in HOLES:
-        p -= cyl(x, y, 1.0, FLOOR + STANDOFF + 1, SCREW_PILOT)
+        p -= cyl(x, y, 1.0, FLOOR + STANDOFF + 1, INSERT_HOLE)
     for x, y in LID_SCREWS:
-        p -= cyl(x, y, RIM - 12, RIM + 1, SCREW_PILOT)
+        p -= cyl(x, y, RIM - 12, RIM + 1, INSERT_HOLE)
 
     lo, hi = ZB + 0.8, ZB + 9.0      # wire windows
     left, right = (X0 - 5, X0 + 0.01), (X1 - 0.01, X1 + 5)

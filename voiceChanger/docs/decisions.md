@@ -22,6 +22,7 @@
 | D-18 | The case lid has two posts just above the amplifier's outer corners | They stop it shaking out of its socket. Both lid screws are far from the antenna |
 | D-19 | Mic holder fits the common round module: 14 mm, 1.6 mm thick, centre hole | Several published footprints agree; sizes are at the top of `mic_holder.py`. The mic is a bottom-port type, so sound enters through the module's bare side |
 | D-20 | The module is clamped between a ledge and foam, not glued | The foam stops breath noise and softens knocks, and can be replaced |
+| D-21 | Brass M2 x 3 heat-set inserts with machine screws, instead of self-tapping screws | They survive repeated opening. Posts grew to 6 mm to leave 1.4 mm of plastic around the 3.2 mm hole, and the lid screws moved 0.2 mm |
 
 ## Checks
 

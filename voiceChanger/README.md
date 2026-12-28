@@ -44,10 +44,12 @@ It always starts muted. The button steps mute, clean, pitch, robot, and works wi
 
 Two printed parts, 37 x 27 x 12 mm. Print `mic-holder-base.stl` and `mic-holder-cap.stl` as they lie, without supports, in PETG or PLA.
 
+Melt the two M2 x 3 brass inserts into the base with a soldering iron before anything else goes in.
+
 1. Tie L/R to GND at the module. Solder the wires on the side with the **metal can** and trim them flush on the other side.
 2. Put the module in with the **metal can down and the bare side with the small hole up**, facing your mouth. The other way round it will sound muffled.
 3. Lay a 14 mm disc of 3 mm open-cell foam (mic windscreen foam) on top. Do not glue or tape over the hole.
-4. Fit the cap with two M2 x 8 screws, just until snug. Hold the cable with two small zip ties.
+4. Fit the cap with two M2 x 8 machine screws into the brass inserts, just until snug. Hold the cable with two small zip ties.
 5. Fix the flat back to the mask with foam tape, which also blocks knocks, or sew it through the holes.
 
 Place it 2-4 cm from the corner of your mouth, not straight in front, so breath passes it. Keep the grille off your skin. Replace the foam when it gets damp.

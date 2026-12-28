@@ -17,7 +17,7 @@ WALL, FLOOR, LID = 2.0, 2.0, 2.2
 STANDOFF = 3.5          # solder tails under the board
 HEADROOM = 26.0         # board top to lid
 FIT = 0.3               # lid lip gap; raise it if the lid is tight
-PILOT = 2.6             # M3 nylon screws straight into plastic, board only
+INSERT_HOLE = 4.0       # for M3 x 4 mm brass heat-set inserts, about 4.3 mm outside. Board only, nylon screws
 GRIP = 0.5              # how far each lid clip hooks into the wall: less = easier to open
 CLIP_L, CLIP_W, CLIP_T = 12.0, 14.0, 1.5
 
@@ -77,7 +77,7 @@ def make_tray():
         for d in (-2.5, 2.5):
             p -= box(c + d - 1.25, c + d + 1.25, Y0 - WALL - 0.5, Y0 + 0.5, FLOOR + 0.6, FLOOR + 2.8)
     for x, y in HOLES:
-        p -= cyl(x, y, 0.8, RIM, PILOT)
+        p -= cyl(x, y, 0.8, RIM, INSERT_HOLE)
     for side, y in CLIPS:                         # pockets for the lid clips
         p -= hook(side, y, X1 if side > 0 else X0, GRIP + 0.2, 1.9, CLIP_W + 1)
     for x in (X0 - WALL, X1 + WALL):              # coin slots for opening the lid

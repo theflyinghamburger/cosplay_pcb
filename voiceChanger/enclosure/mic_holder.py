@@ -27,7 +27,8 @@ WIRES = 3.6          # space under the module for the can and soldered wires
 WALL = 1.8
 CAP = 2.4
 GRILLE = 1.4         # thickness of the grille itself
-SCREW_PILOT, SCREW_CLEAR, SCREW_HEAD = 1.6, 2.4, 4.4   # M2 x 8 self-tapping, pan head
+INSERT_HOLE = 3.2                        # for M2 x 3 mm brass heat-set inserts, about 3.5 mm outside
+SCREW_CLEAR, SCREW_HEAD = 2.4, 4.4       # M2 x 8 machine screw, pan head
 
 BORE = MODULE_D + 2 * FIT
 CUP = BORE + 2 * WALL
@@ -62,7 +63,7 @@ def make_base():
     p -= cyl(0, 0, FLOOR, SEAT + 0.01, MODULE_D - 2.2)         # leaves a 1.4 mm ledge under the rim
     p -= box(0, CUP, -2.8, 2.8, FLOOR, SEAT + 0.01)            # wires out to the tail
     for y in (-EAR_Y, EAR_Y):
-        p -= cyl(0, y, 1.2, TOP + 1, SCREW_PILOT)
+        p -= cyl(0, y, 1.2, TOP + 1, INSERT_HOLE)
     for x in (CUP / 2 + 4, CUP / 2 + 10):                      # zip-tie slots: hold the cable, or sew through
         for y in (-CABLE_D / 2 - 1.6, CABLE_D / 2 + 1.6):
             p -= box(x - 1.5, x + 1.5, y - 0.8, y + 0.8, -1, FLOOR + 1)

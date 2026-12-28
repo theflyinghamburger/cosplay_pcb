@@ -34,4 +34,6 @@ U2 (socket),1,DIP-14 socket,7.62 mm,,Fit,,,,,,,
 U3 (socket),1,DIP-18 socket,7.62 mm,,Fit,,,,,,,
 S1 (off board),1,run switch,Maintained toggle,Panel,Fit,,,,,,,"Wires to J12. Signal only (3.3 V), so any small switch works"
 W1 (off board),1,XT30 female plug,XT30U-F or XT30H-F,Cable,Fit,,,,,,,"For the battery lead, if the pack does not already have one"
-H1-H4,4,mounting,M3 standoff + screw,,Fit,,,,,,,
+H1-H4,4,mounting,M3 x 6 nylon machine screw,,Fit,,,,,,,Board to case. No longer than 6 mm
+Case lid,2,mounting,M3 x 8 machine screw,,Fit,,,,,,,
+Inserts,6,mounting,"M3 x 4 brass heat-set insert, knurled, about 4.3 mm outside diameter",,Fit,,,,,,,"4 board, 2 lid. Printed holes are 4.0 mm"

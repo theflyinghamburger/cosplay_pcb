@@ -23,7 +23,8 @@ SOCKET = 8.5         # height of the female headers the modules plug into
 HEADROOM = 22.0      # board top to lid. 18 is enough if the speaker wires are soldered to
                      # the amplifier instead of using its screw terminal
 FIT = 0.3            # gap between lid and base; raise it if the lid is tight
-SCREW_PILOT = 1.6    # M2 screws straight into plastic
+INSERT_HOLE = 3.2    # for M2 x 3 mm brass heat-set inserts, about 3.5 mm outside: measure yours
+POST = 6.0           # leaves 1.4 mm of plastic around each insert
 SCREW_CLEAR = 2.4
 # Cable outside diameters
 MIC_D, BUTTON_D, POWER_D, SPEAKER_D = 5.0, 3.4, 4.5, 4.5
@@ -42,7 +43,7 @@ X0, X1 = -0.8, PCB_W + 0.8           # inside faces
 Y0, Y1 = -41.2, 4.0                  # room for cable bends at the front, the antenna at the back
 ZB = FLOOR + STANDOFF + PCB_T        # top of the PCB
 RIM = ZB + HEADROOM
-LID_SCREWS = [(20.0, -38.4), (53.2, -38.4)]          # both far from the antenna
+LID_SCREWS = [(20.0, -38.6), (53.2, -38.6)]          # both far from the antenna
 HOOKS = [(22.0, 30.0), (44.0, 52.0)]                 # X ranges of the lid hooks, antenna side
 ZC = RIM - 6.0                                       # height of the cable holes
 FRONT = [(27.0, MIC_D), (36.5, BUTTON_D), (46.0, POWER_D)]  # x, diameter
@@ -65,16 +66,16 @@ def shell(z0, z1, grow, r):
 def make_base():
     p = shell(0, RIM, WALL, 3.0) - shell(FLOOR, RIM + 1, 0, 1.0)
     for x, y in HOLES:
-        p += cyl(x, y, FLOOR - 0.5, FLOOR + STANDOFF, 5.0)
+        p += cyl(x, y, FLOOR - 0.5, FLOOR + STANDOFF, POST)
     for x, y in RESTS:
         p += cyl(x, y, FLOOR - 0.5, FLOOR + STANDOFF, 3.0)
     for x, y in LID_SCREWS:
-        p += cyl(x, y, FLOOR - 0.5, RIM, 5.4)
-        p += box(x - 2.7, x + 2.7, Y0 - 0.5, y, FLOOR - 0.5, RIM)
+        p += cyl(x, y, FLOOR - 0.5, RIM, POST)
+        p += box(x - POST / 2, x + POST / 2, Y0 - 0.5, y, FLOOR - 0.5, RIM)
     for x, y in HOLES:
-        p -= cyl(x, y, 0.8, RIM, SCREW_PILOT)
+        p -= cyl(x, y, 0.8, RIM, INSERT_HOLE)
     for x, y in LID_SCREWS:
-        p -= cyl(x, y, RIM - 10, RIM + 1, SCREW_PILOT)
+        p -= cyl(x, y, RIM - 10, RIM + 1, INSERT_HOLE)
 
     for x, d in FRONT:                               # cable slots, open at the top
         p -= box(x - d / 2, x + d / 2, Y0 - 5, Y0 + 0.01, ZC, RIM + 1)
