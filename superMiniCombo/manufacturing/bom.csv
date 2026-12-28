@@ -1,0 +1,31 @@
+Reference,Qty,Value,Manufacturer part / spec,Package,Fit,KiCad footprint,Supplier link (NOT stock-checked),Unit cost INR,Stock evidence,ETA to PIN code,Check date,Notes
+C1,1,470u 16V,470 uF 16 V low-ESR,"D8 mm, 3.5 mm pitch",Fit,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,,,
+C2 C4 C5 C6 C7 C10 C12 C14,8,100n 50V,100 nF 50 V ceramic,"Radial, 5.08 mm pitch",Fit,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,,
+C3,1,100u 16V,100 uF 16 V,"D6.3 mm, 2.5 mm pitch",Fit,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,,,,,,
+D1,1,P6KE6.8A,"P6KE6.8A, unidirectional",DO-15,Fit,Diode_THT:D_DO-15_P10.16mm_Horizontal,,,,,,
+F1,1,T2.5A 5x20,"5x20 mm glass fuse, T2.5A 250 V",Fuse + 2 PCB clips,Fit,Fuse:Fuseholder_Littelfuse_100_series_5x20mm,,,,,,Clips: Littelfuse 100 series pattern. Check clip spacing
+J1,1,5V IN,"Phoenix MKDS 1,5/2-5,08 or same footprint",5.08 mm screw terminal,Fit,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,,,,,
+J2 J3,2,LED,"Phoenix MKDS 1,5/3-5,08 or same footprint",5.08 mm screw terminal,Fit,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",,,,,,
+J4 J5,2,LOAD,"Phoenix MKDS 1,5/2-5,08 or same footprint",5.08 mm screw terminal,Fit,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,,,,,
+J6,1,RUN SWITCH,JST B2B-PH-K-S,JST-PH 2 pin,Fit,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,https://spectra.in/jst-b2b-ph-k-s-ph-series-2-pin-2mm-pitch-relimate-male-straight-connector,,,,,Plus PHR-2 pigtail and a maintained toggle switch
+J7,1,MAX98357A,"Female header 1x7, 2.54 mm",8.5 mm high,Fit,cosplay:MAX98357A_Breakout_Socket,https://probots.co.in/max98357-i2s-3w-class-d-amplifier-module-for-raspberry-pi-esp32.html,,,,,Link is a candidate module: confirm A version and pin order. Plus 8 ohm speaker
+J10,1,I2S MIC,JST B6B-PH-K-S,JST-PH 6 pin,Fit,Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,https://spectra.in/jst-b6b-ph-k-s-ph-series-6-pin-2mm-pitch-relimate-male-straight-connector,,,,,Plus PHR-6 pigtail and INMP441 module (https://robu.in/product/inmp441-mems-high-precision-omnidirectional-microphone-module-i2s/)
+JP1,1,MCU 5V LINK,"Pin header 1x2 + shunt, 2 A or more",2.54 mm,Fit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,,,,,
+Q1,1,IRLZ44N,"Infineon IRLZ44N, logic level",TO-220,Fit,Package_TO_SOT_THT:TO-220-3_Vertical,,,,,,"Not IRFZ44N, which needs 10 V gate drive"
+R1,1,1k,1k 1/4 W 5 % axial,7.62 mm pitch,Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+R2 R12,2,100k,100k 1/4 W 5 % axial,7.62 mm pitch,Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+R3 R4 R7 R8,4,10k,10k 1/4 W 5 % axial,7.62 mm pitch,Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+R5 R6,2,330,330 1/4 W 5 % axial,7.62 mm pitch,Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+R9 R10 R11,3,0R,Wire link or 0 ohm axial,7.62 mm pitch,Fit,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+U1,1,ESP32-C3 SuperMini,"ESP32-C3 SuperMini, 16 pin",Module,Fit,cosplay:ESP32-C3_SuperMini_Socket,,,,,,"Measure before ordering boards. Plus 2 female headers 1x8, 2.54 mm"
+U2,1,SN74HCT125N,TI SN74HCT125N,PDIP-14,Fit,Package_DIP:DIP-14_W7.62mm_Socket,https://robu.in/product/sn74hct125n-texas-instruments-buffer-74hct125-4-5-v-to-5-5-v-dip-14/,,,,,Not 74HC125. Plus DIP-14 socket
+U3,1,ULN2803A,ST ULN2803A or equivalent,PDIP-18,Fit,Package_DIP:DIP-18_W7.62mm_Socket,,,,,,Plus DIP-18 socket
+C8 C9 C15,3,470u 16V,470 uF 16 V low-ESR,"D8 mm, 3.5 mm pitch",DNP,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,,,
+C11,1,100u 16V,100 uF 16 V,"D6.3 mm, 2.5 mm pitch",DNP,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,,,,,,
+C13,1,220u 16V,220 uF 16 V low-ESR,"D8 mm, 3.5 mm pitch",DNP,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,,,,,
+D2 D3,2,1N5819,1N5819,DO-41,DNP,Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal,,,,,,Optional
+J8,1,I2C,Pin header 1x4,2.54 mm,DNP,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,,,,,I2C profile only
+J9,1,SERVO,Pin header 1x3,2.54 mm,DNP,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,,,Servo profile only
+R13 R14,2,4.7k,4.7k 1/4 W 5 % axial,7.62 mm pitch,DNP,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+R15,1,220,220 1/4 W 5 % axial,7.62 mm pitch,DNP,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,,,
+,4,Nylon M3,"M3 nylon screws, 6-8 mm",,Fit,,,,,,,Board to case. The lid snaps on

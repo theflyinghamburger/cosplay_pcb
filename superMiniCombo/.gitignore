@@ -1,0 +1,12 @@
+# KiCad per-user state, backups and locks
+*.kicad_prl
+*-backups/
+*.lck
+~*
+_autosave-*
+fp-info-cache
+\#auto_saved_files\#
+*.bak
+
+# Arduino build output
+build/

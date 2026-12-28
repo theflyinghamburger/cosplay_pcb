@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "voice")(type "KiCad")(uri "${KIPRJMOD}/footprints/voice.pretty")(options "")(descr "Project footprints"))
+)

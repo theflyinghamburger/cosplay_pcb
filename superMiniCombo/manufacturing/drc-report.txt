@@ -1,0 +1,46 @@
+** Drc report for cosplay-controller-c3.kicad_pcb **
+** Created on 2026-12-25T18:46:23 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 7 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(138.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(137.7200 mm, 86.2500 mm): Polygon of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 115.0000 mm): Segment on Edge.Cuts
+    @(115.8000 mm, 114.7200 mm): Polygon of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(138.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(137.7200 mm, 102.6000 mm): Polygon of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 52.0000 mm): Arc on Edge.Cuts
+    @(127.6800 mm, 50.8100 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(136.0000 mm, 52.0000 mm): Arc on Edge.Cuts
+    @(137.7200 mm, 50.8100 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(138.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(137.7200 mm, 58.5500 mm): Polygon of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(138.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(137.7200 mm, 69.8500 mm): Polygon of J5 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

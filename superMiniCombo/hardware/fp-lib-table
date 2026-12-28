@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "cosplay")(type "KiCad")(uri "${KIPRJMOD}/footprints/cosplay.pretty")(options "")(descr "Project footprints"))
+)
