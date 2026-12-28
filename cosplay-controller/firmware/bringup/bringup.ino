@@ -1,23 +1,32 @@
-// Hardware bring-up test for the cosplay controller, Rev 0.1.
+// Hardware bring-up test for the cosplay controller, Rev 0.2.
 // Needs: esp32 Arduino core 3.x or later (compiled with 4.0.0), Adafruit NeoPixel. Board: "DOIT ESP32 DEVKIT V1".
 //
-// Program the module OUT of the board. Never connect USB while VIN is powered.
-// The test therefore runs without a serial port; the module's blue LED shows
-// the number of I2C devices found at boot (one blink each).
+// Program over USB with the module in the board. Unplug J1 and J2 first, unless
+// you have checked that your module has the diode between USB 5 V and VIN.
+// Serial monitor: 115200. The module's blue LED also blinks once per I2C device.
+//
+// The run switch on J12 is only a signal to GPIO34. Power stays on when it is
+// open, so this code is what turns everything off.
 //
 // Switch closed: chase on J3, J4, J5, J6 in turn, then the optional tests below.
-// Switch open or unplugged: LEDs black, all outputs off.
+// Switch open or unplugged: LEDs black, load outputs, servo pulses and audio off.
 #include <Adafruit_NeoPixel.h>
 #include <Wire.h>
 #include "board_pins.h"
 
-// Leave at 0 until J11 is wired and checked with a test load (handoff 12.2 step 6).
+// Leave at 0 until the JP1 voltage is set and checked with a test load.
 #define ENABLE_LOAD_TEST  0
 #define ENABLE_SERVO_TEST 0
+#define ENABLE_AUDIO_TEST 0  // quiet 440 Hz tone on J15
 
 constexpr uint16_t PIXELS = 8;       // pixels driven per strip
-constexpr uint8_t  BRIGHTNESS = 20;  // of 255
+constexpr uint8_t  BRIGHTNESS = 20;  // of 255; keep low on USB power (about 1 A for everything)
 constexpr uint32_t DEBOUNCE_MS = 30;
+
+#if ENABLE_AUDIO_TEST
+#include <ESP_I2S.h>
+I2SClass i2s;
+#endif
 
 Adafruit_NeoPixel strip[4] = {
   {PIXELS, PIN_LED[0], NEO_GRB + NEO_KHZ800}, {PIXELS, PIN_LED[1], NEO_GRB + NEO_KHZ800},
@@ -100,5 +109,17 @@ void loop() {
     if (!wait(600)) break;
   }
   ledcDetach(PIN_SERVO);
+#endif
+
+#if ENABLE_AUDIO_TEST
+  i2s.setPins(PIN_I2S_BCLK, PIN_I2S_WS, PIN_I2S_DOUT);
+  if (i2s.begin(I2S_MODE_STD, 16000, I2S_DATA_BIT_WIDTH_16BIT, I2S_SLOT_MODE_STEREO)) {
+    for (uint32_t n = 0; n < 16000 && poll(); n++) {  // one second
+      int16_t v = 1500 * sinf(2 * PI * 440 * n / 16000);
+      int16_t frame[2] = {v, v};
+      i2s.write((uint8_t *)frame, sizeof frame);
+    }
+    i2s.end();
+  }
 #endif
 }

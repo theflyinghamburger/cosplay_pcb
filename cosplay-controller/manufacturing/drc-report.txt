@@ -1,60 +1,64 @@
 ** Drc report for cosplay-controller.kicad_pcb **
-** Created on 2026-12-25T08:00:04 **
+** Created on 2026-12-25T10:55:47 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 13 DRC violations **
+** Found 14 DRC violations **
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(148.0000 mm, 137.0000 mm): Segment on Edge.Cuts
-    @(103.5000 mm, 136.7200 mm): Polygon of J14 on F.Silkscreen
+    @(144.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(65.8400 mm, 121.7100 mm): Segment of J2 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(148.0000 mm, 137.0000 mm): Segment on Edge.Cuts
-    @(92.0000 mm, 136.7200 mm): Polygon of J1 on F.Silkscreen
+    @(144.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(75.9600 mm, 121.7100 mm): Segment of J2 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(150.0000 mm, 52.0000 mm): Segment on Edge.Cuts
-    @(149.7200 mm, 88.0000 mm): Polygon of J4 on F.Silkscreen
+    @(52.0000 mm, 52.0000 mm): Arc on Edge.Cuts
+    @(50.2800 mm, 50.7400 mm): Segment of J10 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(150.0000 mm, 52.0000 mm): Segment on Edge.Cuts
-    @(149.7200 mm, 105.0000 mm): Polygon of J5 on F.Silkscreen
+    @(52.0000 mm, 52.0000 mm): Arc on Edge.Cuts
+    @(50.2800 mm, 53.1000 mm): Segment of J10 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(148.0000 mm, 137.0000 mm): Segment on Edge.Cuts
-    @(61.0000 mm, 136.7200 mm): Polygon of J11 on F.Silkscreen
+    @(50.0000 mm, 118.0000 mm): Segment on Edge.Cuts
+    @(50.2800 mm, 53.4000 mm): Polygon of J10 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(50.0000 mm, 135.0000 mm): Segment on Edge.Cuts
-    @(50.2800 mm, 60.7000 mm): Polygon of J10 on F.Silkscreen
+    @(144.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(112.3000 mm, 119.7200 mm): Polygon of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(150.0000 mm, 52.0000 mm): Segment on Edge.Cuts
-    @(149.7200 mm, 71.0000 mm): Polygon of J3 on F.Silkscreen
+    @(146.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(145.7200 mm, 115.3000 mm): Polygon of J6 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(50.0000 mm, 135.0000 mm): Segment on Edge.Cuts
-    @(50.2800 mm, 83.3000 mm): Polygon of J8 on F.Silkscreen
+    @(50.0000 mm, 118.0000 mm): Segment on Edge.Cuts
+    @(50.2800 mm, 76.0000 mm): Polygon of J8 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(148.0000 mm, 137.0000 mm): Segment on Edge.Cuts
-    @(80.7000 mm, 136.7200 mm): Polygon of J2 on F.Silkscreen
+    @(146.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(145.7200 mm, 81.5000 mm): Polygon of J4 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(50.0000 mm, 135.0000 mm): Segment on Edge.Cuts
-    @(50.2800 mm, 105.9000 mm): Polygon of J12 on F.Silkscreen
+    @(50.0000 mm, 118.0000 mm): Segment on Edge.Cuts
+    @(50.2800 mm, 64.7000 mm): Polygon of J9 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(50.0000 mm, 135.0000 mm): Segment on Edge.Cuts
-    @(50.2800 mm, 94.6000 mm): Polygon of J7 on F.Silkscreen
+    @(50.0000 mm, 118.0000 mm): Segment on Edge.Cuts
+    @(50.2800 mm, 87.3000 mm): Polygon of J7 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(50.0000 mm, 135.0000 mm): Segment on Edge.Cuts
-    @(50.2800 mm, 72.0000 mm): Polygon of J9 on F.Silkscreen
+    @(144.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(101.0000 mm, 119.7200 mm): Polygon of J12 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(150.0000 mm, 52.0000 mm): Segment on Edge.Cuts
-    @(149.7200 mm, 122.0000 mm): Polygon of J6 on F.Silkscreen
+    @(146.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(145.7200 mm, 64.6000 mm): Polygon of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.0000 mm, 52.0000 mm): Segment on Edge.Cuts
+    @(145.7200 mm, 98.4000 mm): Polygon of J5 on F.Silkscreen
 
 ** Found 0 unconnected pads **
 

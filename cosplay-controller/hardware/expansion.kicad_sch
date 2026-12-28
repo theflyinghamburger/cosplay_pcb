@@ -1,211 +1,6 @@
 (kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "ef240549-e0a7-5322-beb1-4bfeb78858be") (paper "A4")
-(title_block (title "Expansion: servo, audio, I2C, spare") (company "Cosplay Prop Controller") (date "2026-12-25") (rev "0.1") (comment 1 "PRELIMINARY - not released for fabrication"))
-(lib_symbols (symbol "Connector:Screw_Terminal_01x02"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x02"
-			(at 0 -5.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "screw terminal"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "TerminalBlock*:*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Screw_Terminal_01x02_1_1"
-			(rectangle
-				(start -1.27 1.27)
-				(end 1.27 -3.81)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.3556 0.508) (xy 0.508 -0.3302)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 0.635)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	) (symbol "Connector_Generic:Conn_01x03"
+(title_block (title "Expansion: audio, servo, I2C, spare") (company "Cosplay Prop Controller") (date "2026-12-25") (rev "0.2") (comment 1 "PRELIMINARY - not released for fabrication"))
+(lib_symbols (symbol "Connector_Generic:Conn_01x03"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -606,250 +401,6 @@
 			)
 		)
 		(embedded_fonts no)
-	) (symbol "Connector_Generic:Conn_01x05"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 7.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x05"
-			(at 0 -7.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Conn_01x05_1_1"
-			(rectangle
-				(start -1.27 6.35)
-				(end 1.27 -6.35)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -1.27 5.207)
-				(end 0 4.953)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 2.667)
-				(end 0 2.413)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -2.413)
-				(end 0 -2.667)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -4.953)
-				(end 0 -5.207)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 5.08 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 2.54 0)
-				(length 3.81)
-				(name "Pin_2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -5.08 0)
-				(length 3.81)
-				(name "Pin_5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
 	) (symbol "Connector_Generic:Conn_01x06"
 		(pin_names
 			(offset 1.016)
@@ -1123,42 +674,38 @@
 			)
 		)
 		(embedded_fonts no)
-	) (symbol "Device:C_Polarized"
-		(pin_numbers
-			(hide yes)
-		)
+	) (symbol "Connector_Generic:Conn_01x07"
 		(pin_names
-			(offset 0.254)
+			(offset 1.016)
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.635 2.54 0)
+		(property "Reference" "J"
+			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
-			(at 0.635 -2.54 0)
+		(property "Value" "Conn_01x07"
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 0.9652 -3.81 0)
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1179,7 +726,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1190,7 +737,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "connector"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1201,7 +748,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "CP_*"
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1212,12 +759,329 @@
 				)
 			)
 		)
-		(symbol "C_Polarized_0_1"
+		(symbol "Conn_01x07_1_1"
 			(rectangle
-				(start -2.286 0.508)
-				(end 2.286 1.016)
+				(start -1.27 8.89)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:Polyfuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at -2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*polyfuse* *PTC*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Polyfuse_0_1"
+			(polyline
+				(pts
+					(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+				)
 				(stroke
 					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.762 2.54)
+				(end 0.762 -2.54)
+				(stroke
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -1226,7 +1090,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.778 2.286) (xy -0.762 2.286)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1234,36 +1098,13 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 2.794) (xy -1.27 1.778)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 2.286 -0.508)
-				(end -2.286 -1.016)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 		)
-		(symbol "C_Polarized_1_1"
+		(symbol "Polyfuse_1_1"
 			(pin passive line
 				(at 0 3.81 270)
-				(length 2.794)
+				(length 1.27)
 				(name ""
 					(effects
 						(font
@@ -1281,7 +1122,7 @@
 			)
 			(pin passive line
 				(at 0 -3.81 90)
-				(length 2.794)
+				(length 1.27)
 				(name ""
 					(effects
 						(font
@@ -1691,73 +1532,72 @@
 		)
 		(embedded_fonts no)
 	))
-(text "SERVO - external regulated 5-6 V supply only. Never VHIGH." (exclude_from_sim no) (at 15.24 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "b8a7ab96-df49-593f-95e4-20face3eb9a7"))
-(symbol (lib_id "Connector_Generic:Conn_01x03") (at 76.2 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92f48e13-1874-57e4-992c-a48a4029553c")(property "Reference" "J13" (at 79.248 34.798 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SERVO" (at 79.248 37.338 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 76.2 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 76.2 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 76.2 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6ec445db-ba6e-5070-bc25-07beb1615024"))(pin "2" (uuid "a23cf501-d2a9-5487-909a-6ece0bad9501"))(pin "3" (uuid "1f4cbfdf-640a-5dbb-ab38-5526a31b850d"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J13") (unit 1)))))
-(wire (pts (xy 71.12 33.02) (xy 53.34 33.02)) (stroke (width 0) (type default)) (uuid "a025edf8-1500-5817-9b36-af69e7ef10ed"))
-(symbol (lib_id "power:GND") (at 53.34 33.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7d0a3d54-5270-5e3c-80c8-afe29c0cb00a")(property "Reference" "#PWR047" (at 55.88 31.75 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 53.34 37.084 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 53.34 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 53.34 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 53.34 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "a83564f2-9ae2-5c2d-82ac-05c1010ad0fa"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR047") (unit 1)))))
-(wire (pts (xy 71.12 35.56) (xy 68.58 35.56)) (stroke (width 0) (type default)) (uuid "8094a544-74e9-50f0-9111-9dd396a8505f"))
-(global_label "SERVO_5V" (shape passive) (at 68.58 35.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "75de3326-76a0-5137-8369-f5c16074ebd6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 68.58 35.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 71.12 38.1) (xy 68.58 38.1)) (stroke (width 0) (type default)) (uuid "7cd24099-79c8-5053-9d92-b39b0d404f22"))
-(global_label "SERVO_SIG" (shape passive) (at 68.58 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "22927d96-c8bd-59ff-a49e-8bca474ee981") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 68.58 38.1 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 27.94 60.96 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8b54cc24-ac40-51e3-8d95-59cd6f6182c4")(property "Reference" "J14" (at 27.94 55.372 0) (effects (font (size 1.27 1.27))))(property "Value" "SERVO PWR 5-6V" (at 27.94 57.404 0) (effects (font (size 1.27 1.27))))(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 27.94 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 27.94 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 27.94 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3ffa9d2b-a367-59b3-b424-5e4f94b90f9c"))(pin "2" (uuid "900dd44e-ba0d-5540-bb1d-59833c50a419"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J14") (unit 1)))))
-(wire (pts (xy 33.02 60.96) (xy 50.8 60.96)) (stroke (width 0) (type default)) (uuid "1c277dc6-85e9-58bd-9d0a-e398b0effd2f"))
-(wire (pts (xy 50.8 60.96) (xy 66.04 60.96)) (stroke (width 0) (type default)) (uuid "7603e2d2-eb6e-5eb1-863c-710c8c4c8ab3"))
-(junction (at 50.8 60.96) (diameter 0) (color 0 0 0 0) (uuid "e690667f-21cd-5f9b-98c3-47219220430d"))
-(global_label "SERVO_5V" (shape passive) (at 66.04 60.96 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0f6a6b44-9216-5a5c-a8a6-a7ece44abd02") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 66.04 60.96 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 33.02 63.5) (xy 35.56 63.5)) (stroke (width 0) (type default)) (uuid "c395912c-48f9-5bf7-be3b-1c2782980f12"))
-(symbol (lib_id "power:GND") (at 35.56 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1f8852d7-a92d-580b-beb6-360d217dae54")(property "Reference" "#PWR048" (at 38.1 62.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 35.56 67.564 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 35.56 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 35.56 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 35.56 63.5 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "2e7b325b-3597-5698-97a0-745389d65e97"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR048") (unit 1)))))
-(symbol (lib_id "Device:C_Polarized") (at 50.8 64.77 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "f87acbe0-efa5-51cf-acee-f3d3bc38a238")(property "Reference" "C17" (at 53.848 63.754 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "470u 16V" (at 53.848 66.294 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" (at 50.8 64.77 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 50.8 64.77 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Polarized capacitor" (at 50.8 64.77 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "ae8a9b9c-66f7-5684-966e-941819685115"))(pin "2" (uuid "08bda060-fc83-56a1-8add-bfd65e35ef49"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "C17") (unit 1)))))
-(symbol (lib_id "power:GND") (at 50.8 68.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9cac9aaf-b538-572b-a5d3-75fccd405f28")(property "Reference" "#PWR049" (at 53.34 67.31 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 50.8 72.644 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 50.8 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 50.8 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6f004779-0d6f-589b-a87f-8181ebea1fb3"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR049") (unit 1)))))
+(text "SERVO - 5 V through F4. Feed J1 when using a servo; USB alone is too weak." (exclude_from_sim no) (at 15.24 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "b8a7ab96-df49-593f-95e4-20face3eb9a7"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 86.36 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92f48e13-1874-57e4-992c-a48a4029553c")(property "Reference" "J13" (at 89.408 34.798 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SERVO" (at 89.408 37.338 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 86.36 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 86.36 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 86.36 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6ec445db-ba6e-5070-bc25-07beb1615024"))(pin "2" (uuid "a23cf501-d2a9-5487-909a-6ece0bad9501"))(pin "3" (uuid "1f4cbfdf-640a-5dbb-ab38-5526a31b850d"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J13") (unit 1)))))
+(wire (pts (xy 81.28 33.02) (xy 63.5 33.02)) (stroke (width 0) (type default)) (uuid "a025edf8-1500-5817-9b36-af69e7ef10ed"))
+(symbol (lib_id "power:GND") (at 63.5 33.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "69c1a83e-8cc9-581c-b740-6a02016e470a")(property "Reference" "#PWR042" (at 66.04 31.75 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 63.5 37.084 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 63.5 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 63.5 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 63.5 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "47fc583c-0539-5cec-a907-50a41faa3138"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR042") (unit 1)))))
+(wire (pts (xy 81.28 35.56) (xy 78.74 35.56)) (stroke (width 0) (type default)) (uuid "8094a544-74e9-50f0-9111-9dd396a8505f"))
+(global_label "SERVO_5V" (shape passive) (at 78.74 35.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "75de3326-76a0-5137-8369-f5c16074ebd6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 78.74 35.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 81.28 38.1) (xy 78.74 38.1)) (stroke (width 0) (type default)) (uuid "7cd24099-79c8-5053-9d92-b39b0d404f22"))
+(global_label "SERVO_SIG" (shape passive) (at 78.74 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "22927d96-c8bd-59ff-a49e-8bca474ee981") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 78.74 38.1 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(global_label "+5V_BUS" (shape passive) (at 27.94 66.04 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1c277dc6-85e9-58bd-9d0a-e398b0effd2f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 66.04 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "Device:Polyfuse") (at 38.1 66.04 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85d934b1-c9f1-544c-bd88-1f13b68ab113")(property "Reference" "F4" (at 38.1 63.5 90) (effects (font (size 1.27 1.27))))(property "Value" "1.1A PTC" (at 38.1 68.58 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Fuse:Fuse_Bourns_MF-RHT100" (at 38.1 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 38.1 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resettable fuse, polymeric positive temperature coefficient" (at 38.1 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Note" "Bourns MF-R110. Limits a stalled servo" (at 38.1 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "c56ecc11-9343-54c8-85cc-ebc0f6d2aeb3"))(pin "2" (uuid "842677f7-7095-5d8c-88f3-f3345a7053fe"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "F4") (unit 1)))))
+(wire (pts (xy 27.94 66.04) (xy 34.29 66.04)) (stroke (width 0) (type default)) (uuid "7603e2d2-eb6e-5eb1-863c-710c8c4c8ab3"))
+(wire (pts (xy 41.91 66.04) (xy 50.8 66.04)) (stroke (width 0) (type default)) (uuid "e690667f-21cd-5f9b-98c3-47219220430d"))
+(global_label "SERVO_5V" (shape passive) (at 50.8 66.04 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0f6a6b44-9216-5a5c-a8a6-a7ece44abd02") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 66.04 0) (hide yes) (effects (font (size 1.27 1.27)))))
 (symbol (lib_id "Device:R") (at 31.75 83.82 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "da94b456-e212-5ec8-a9d8-320b4b08cc31")(property "Reference" "R17" (at 31.75 81.28 90) (effects (font (size 1.27 1.27))))(property "Value" "220" (at 31.75 86.36 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 31.75 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 31.75 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 31.75 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "76ad8d8c-609f-5780-a97a-8279abe70f50"))(pin "2" (uuid "6cfb1a51-7d22-5c57-b11f-64f579024bff"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "R17") (unit 1)))))
-(wire (pts (xy 27.94 83.82) (xy 25.4 83.82)) (stroke (width 0) (type default)) (uuid "9a2db480-f784-5499-a082-1c7a4356e8b3"))
-(global_label "SERVO_PWM" (shape passive) (at 25.4 83.82 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e24dd254-921c-5e43-a189-24ea9dafb450") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 35.56 83.82) (xy 38.1 83.82)) (stroke (width 0) (type default)) (uuid "a85be6fa-99bc-5e19-8699-1bb4fadeb830"))
-(global_label "SERVO_SIG" (shape passive) (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5262c566-8b19-578f-9b40-7b0c7145efa0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 38.1 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(text "I2S AUDIO - logic signals only, amplifier has its own supply" (exclude_from_sim no) (at 127 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "1d8e6741-d594-54eb-b1f9-c5635a5c798e"))
-(symbol (lib_id "Connector_Generic:Conn_01x05") (at 203.2 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "242dcff1-e480-5743-bba5-475ad48a1db7")(property "Reference" "J15" (at 206.248 37.338 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AUDIO I2S" (at 206.248 39.878 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical" (at 203.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 203.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 203.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f98a3103-fc39-56a8-b92e-c4ab959b5e61"))(pin "2" (uuid "d39b83d4-0484-550d-b58c-949568391e67"))(pin "3" (uuid "67b9bad4-0b71-517b-9403-ddbb27e20d1a"))(pin "4" (uuid "45253312-e179-5e81-8697-fa4d5d0f9cc0"))(pin "5" (uuid "160cad2d-5509-54fc-9e37-d9ede9bbca5b"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J15") (unit 1)))))
-(wire (pts (xy 198.12 33.02) (xy 175.26 33.02)) (stroke (width 0) (type default)) (uuid "5d69458f-b631-5d11-ad73-322a4ba58343"))
-(symbol (lib_id "power:+3V3") (at 175.26 33.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "cad56b5e-126a-5d1d-9dcd-96a453090eef")(property "Reference" "#PWR050" (at 177.8 31.75 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 175.26 29.464 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 175.26 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 175.26 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 175.26 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6c179a2a-2447-5ac9-8ac9-2ed32473bb01"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR050") (unit 1)))))
-(wire (pts (xy 198.12 35.56) (xy 180.34 35.56)) (stroke (width 0) (type default)) (uuid "10c4aa15-1341-5601-9f3b-3500b483376f"))
-(symbol (lib_id "power:GND") (at 180.34 35.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1d8c8d05-2e24-5e22-b3e4-7509594d6dd7")(property "Reference" "#PWR051" (at 182.88 34.29 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 39.624 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "1edd4b3b-eb60-5940-a93a-101ae2a21d83"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR051") (unit 1)))))
-(wire (pts (xy 198.12 38.1) (xy 195.58 38.1)) (stroke (width 0) (type default)) (uuid "597be375-1855-55d6-8ba1-2fe778ed5c83"))
-(global_label "AUDIO_BCLK" (shape passive) (at 195.58 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9b8fc899-ed42-5e46-997b-2016b750f9c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 38.1 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 40.64) (xy 195.58 40.64)) (stroke (width 0) (type default)) (uuid "ddefd65d-ee9b-5b3c-8920-e20ffa2ff78f"))
-(global_label "AUDIO_WS" (shape passive) (at 195.58 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2592c770-b077-54a8-b33e-f9c9cec0b9af") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 40.64 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 43.18) (xy 195.58 43.18)) (stroke (width 0) (type default)) (uuid "d4bb5bb4-639c-5698-b04e-de7b39635c74"))
-(global_label "AUDIO_DOUT" (shape passive) (at 195.58 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3a4f2166-a846-539d-9ea5-db2fce7b12a8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 43.18 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(text "I2C - 3.3 V only" (exclude_from_sim no) (at 127 63.5 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "5b295c99-5d86-5a18-be11-aea3bbafbbc7"))
-(symbol (lib_id "Connector_Generic:Conn_01x04") (at 203.2 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dfea397a-7916-5f4c-ba12-1b89491c2b02")(property "Reference" "J16" (at 206.248 77.978 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "I2C 3V3" (at 206.248 80.518 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 203.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 203.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 203.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "be54d996-3095-505c-870b-fece78b4bccd"))(pin "2" (uuid "6c3aa5a4-6564-5dd4-bd4f-1cd8aa852e84"))(pin "3" (uuid "01ed93d4-bf79-59b0-a8ba-cb6007bd0eca"))(pin "4" (uuid "2d7eb831-894e-5497-8c21-964b5627dcd2"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J16") (unit 1)))))
-(wire (pts (xy 198.12 76.2) (xy 175.26 76.2)) (stroke (width 0) (type default)) (uuid "3451bde6-5a5e-54d7-addc-304c30444da0"))
-(symbol (lib_id "power:+3V3") (at 175.26 76.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7375594c-b861-5c04-a884-96c3ac7c47cc")(property "Reference" "#PWR052" (at 177.8 74.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 175.26 72.644 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 175.26 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 175.26 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 175.26 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "635a781e-6325-5db6-a9d5-97fe5716e81c"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR052") (unit 1)))))
-(wire (pts (xy 198.12 78.74) (xy 180.34 78.74)) (stroke (width 0) (type default)) (uuid "8f261591-a7be-5353-9004-074e40e76a85"))
-(symbol (lib_id "power:GND") (at 180.34 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e2a94e01-6f28-5b30-8766-81b048d3ff3b")(property "Reference" "#PWR053" (at 182.88 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 82.804 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "dc26a94a-cb7b-5ef6-bf69-4c425a39fd13"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR053") (unit 1)))))
-(wire (pts (xy 198.12 81.28) (xy 195.58 81.28)) (stroke (width 0) (type default)) (uuid "385a8ba2-34f8-57c8-b62b-cb73cfd8aad6"))
-(global_label "I2C_SDA" (shape passive) (at 195.58 81.28 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "614218aa-cf5d-54a5-873d-9a2fc1ef2bdc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 81.28 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 83.82) (xy 195.58 83.82)) (stroke (width 0) (type default)) (uuid "02e73cf1-cb3f-5bec-87c7-6575e400af20"))
-(global_label "I2C_SCL" (shape passive) (at 195.58 83.82 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fda035d4-7064-532f-8d1e-3fa4cf30aeae") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(symbol (lib_id "Device:R") (at 132.08 85.09 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "636c2bf4-52d8-5a6b-a441-3622a7c6f553")(property "Reference" "R15" (at 134.62 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 134.62 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 132.08 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 132.08 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 132.08 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "0250ac57-b1de-513c-9c07-4eab6a628fef"))(pin "2" (uuid "89db1c3e-8979-5b77-83bd-a5d6e1ec7b4c"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "R15") (unit 1)))))
-(wire (pts (xy 132.08 81.28) (xy 132.08 78.74)) (stroke (width 0) (type default)) (uuid "85a15c35-f069-5aee-a9a7-87dba6dbb5b1"))
-(symbol (lib_id "power:+3V3") (at 132.08 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "42ac0fe8-525b-5d1a-8418-0e688fc7b90f")(property "Reference" "#PWR054" (at 134.62 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 132.08 75.184 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 132.08 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 132.08 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 132.08 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "55c02afa-6c91-540c-9826-952e60ab0285"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR054") (unit 1)))))
-(wire (pts (xy 132.08 88.9) (xy 132.08 91.44)) (stroke (width 0) (type default)) (uuid "f76ff3fa-217c-52f0-bff1-898a9779c670"))
-(global_label "I2C_SDA" (shape passive) (at 132.08 91.44 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4ab158db-2662-5ea9-a8c1-c9d2eaaed5b7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 91.44 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(symbol (lib_id "Device:R") (at 152.4 85.09 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "ede0f5a5-ac34-5a24-9c72-71698e0ca833")(property "Reference" "R16" (at 154.94 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 154.94 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 152.4 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 152.4 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 152.4 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "1229aaa6-3cd5-50d2-bcb4-b24b5cf963b8"))(pin "2" (uuid "2ef6e438-b898-5bfd-9155-b6e512635bb4"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "R16") (unit 1)))))
-(wire (pts (xy 152.4 81.28) (xy 152.4 78.74)) (stroke (width 0) (type default)) (uuid "0e4fe45a-f000-5f28-8583-d23401fc2379"))
-(symbol (lib_id "power:+3V3") (at 152.4 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bb7b3361-176a-5ee7-9513-0401641a622c")(property "Reference" "#PWR055" (at 154.94 77.47 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 152.4 75.184 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 152.4 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 152.4 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 152.4 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "b3319c86-4ae3-5701-bee6-f2ffbd78488a"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR055") (unit 1)))))
-(wire (pts (xy 152.4 88.9) (xy 152.4 91.44)) (stroke (width 0) (type default)) (uuid "c410c162-ee99-5f49-9dfc-2021a486d5a1"))
-(global_label "I2C_SCL" (shape passive) (at 152.4 91.44 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c0f6b202-a82a-5ef3-b9f9-4663fe166abc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 152.4 91.44 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(text "SPARE - GPIO35/36/39 are input only, no internal pulls" (exclude_from_sim no) (at 127 116.84 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "e8e214cc-87d1-5170-a714-69ec31769105"))
+(wire (pts (xy 27.94 83.82) (xy 25.4 83.82)) (stroke (width 0) (type default)) (uuid "c395912c-48f9-5bf7-be3b-1c2782980f12"))
+(global_label "SERVO_PWM" (shape passive) (at 25.4 83.82 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9a2db480-f784-5499-a082-1c7a4356e8b3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 25.4 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 35.56 83.82) (xy 38.1 83.82)) (stroke (width 0) (type default)) (uuid "e24dd254-921c-5e43-a189-24ea9dafb450"))
+(global_label "SERVO_SIG" (shape passive) (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a85be6fa-99bc-5e19-8699-1bb4fadeb830") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 38.1 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "I2S AUDIO - matches the MAX98357A breakout pin order" (exclude_from_sim no) (at 127 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "5262c566-8b19-578f-9b40-7b0c7145efa0"))
+(symbol (lib_id "Connector_Generic:Conn_01x07") (at 203.2 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "242dcff1-e480-5743-bba5-475ad48a1db7")(property "Reference" "J15" (at 206.248 42.418 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "I2S AMP" (at 206.248 44.958 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical" (at 203.2 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 203.2 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 203.2 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f98a3103-fc39-56a8-b92e-c4ab959b5e61"))(pin "2" (uuid "d39b83d4-0484-550d-b58c-949568391e67"))(pin "3" (uuid "67b9bad4-0b71-517b-9403-ddbb27e20d1a"))(pin "4" (uuid "45253312-e179-5e81-8697-fa4d5d0f9cc0"))(pin "5" (uuid "160cad2d-5509-54fc-9e37-d9ede9bbca5b"))(pin "6" (uuid "1fbde7fa-45ef-51e1-91a4-b66fb39c80d4"))(pin "7" (uuid "da8446c3-d39a-5672-b700-e7b2b127d9a7"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J15") (unit 1)))))
+(wire (pts (xy 198.12 35.56) (xy 195.58 35.56)) (stroke (width 0) (type default)) (uuid "1d8e6741-d594-54eb-b1f9-c5635a5c798e"))
+(global_label "AUDIO_WS" (shape passive) (at 195.58 35.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5d69458f-b631-5d11-ad73-322a4ba58343") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 35.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 38.1) (xy 195.58 38.1)) (stroke (width 0) (type default)) (uuid "10c4aa15-1341-5601-9f3b-3500b483376f"))
+(global_label "AUDIO_BCLK" (shape passive) (at 195.58 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "597be375-1855-55d6-8ba1-2fe778ed5c83") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 38.1 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 40.64) (xy 195.58 40.64)) (stroke (width 0) (type default)) (uuid "9b8fc899-ed42-5e46-997b-2016b750f9c1"))
+(global_label "AUDIO_DOUT" (shape passive) (at 195.58 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ddefd65d-ee9b-5b3c-8920-e20ffa2ff78f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 40.64 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(no_connect (at 198.12 43.18) (uuid "2592c770-b077-54a8-b33e-f9c9cec0b9af"))
+(no_connect (at 198.12 45.72) (uuid "d4bb5bb4-639c-5698-b04e-de7b39635c74"))
+(wire (pts (xy 198.12 48.26) (xy 180.34 48.26)) (stroke (width 0) (type default)) (uuid "3a4f2166-a846-539d-9ea5-db2fce7b12a8"))
+(symbol (lib_id "power:GND") (at 180.34 48.26 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "861933b3-0a61-5664-9af1-10add0d2b92b")(property "Reference" "#PWR043" (at 182.88 46.99 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 52.324 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "cd6e31d7-bdf8-5219-999b-f67b917661f2"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR043") (unit 1)))))
+(wire (pts (xy 198.12 50.8) (xy 195.58 50.8)) (stroke (width 0) (type default)) (uuid "5b295c99-5d86-5a18-be11-aea3bbafbbc7"))
+(global_label "+5V_BUS" (shape passive) (at 195.58 50.8 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3451bde6-5a5e-54d7-addc-304c30444da0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 50.8 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "Pins 4 and 5 are GAIN and SD: left to the module." (exclude_from_sim no) (at 127 60.96 0) (effects (font (size 1.2 1.2)) (justify left top)) (uuid "8f261591-a7be-5353-9004-074e40e76a85"))
+(text "I2C - 3.3 V only, common OLED pin order" (exclude_from_sim no) (at 127 71.12 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "385a8ba2-34f8-57c8-b62b-cb73cfd8aad6"))
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 203.2 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dfea397a-7916-5f4c-ba12-1b89491c2b02")(property "Reference" "J16" (at 206.248 85.598 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "I2C 3V3" (at 206.248 88.138 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 203.2 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 203.2 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 203.2 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "be54d996-3095-505c-870b-fece78b4bccd"))(pin "2" (uuid "6c3aa5a4-6564-5dd4-bd4f-1cd8aa852e84"))(pin "3" (uuid "01ed93d4-bf79-59b0-a8ba-cb6007bd0eca"))(pin "4" (uuid "2d7eb831-894e-5497-8c21-964b5627dcd2"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J16") (unit 1)))))
+(wire (pts (xy 198.12 83.82) (xy 180.34 83.82)) (stroke (width 0) (type default)) (uuid "614218aa-cf5d-54a5-873d-9a2fc1ef2bdc"))
+(symbol (lib_id "power:GND") (at 180.34 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3dc9f46a-f005-538d-be47-9cb17ff508dc")(property "Reference" "#PWR044" (at 182.88 82.55 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 87.884 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "50d4b160-8adf-54e8-b4b1-8eeb96f53b16"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR044") (unit 1)))))
+(wire (pts (xy 198.12 86.36) (xy 175.26 86.36)) (stroke (width 0) (type default)) (uuid "02e73cf1-cb3f-5bec-87c7-6575e400af20"))
+(symbol (lib_id "power:+3V3") (at 175.26 86.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "56dc0b9a-1c05-51b7-9af3-ee24356d06f6")(property "Reference" "#PWR045" (at 177.8 85.09 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 175.26 82.804 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 175.26 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 175.26 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 175.26 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "8b626bfc-0fc5-5e9d-881b-fdc6995a5796"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR045") (unit 1)))))
+(wire (pts (xy 198.12 88.9) (xy 195.58 88.9)) (stroke (width 0) (type default)) (uuid "fda035d4-7064-532f-8d1e-3fa4cf30aeae"))
+(global_label "I2C_SCL" (shape passive) (at 195.58 88.9 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "85a15c35-f069-5aee-a9a7-87dba6dbb5b1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 88.9 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 91.44) (xy 195.58 91.44)) (stroke (width 0) (type default)) (uuid "f76ff3fa-217c-52f0-bff1-898a9779c670"))
+(global_label "I2C_SDA" (shape passive) (at 195.58 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4ab158db-2662-5ea9-a8c1-c9d2eaaed5b7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 91.44 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "Device:R") (at 132.08 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "636c2bf4-52d8-5a6b-a441-3622a7c6f553")(property "Reference" "R15" (at 134.62 88.9 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 134.62 91.44 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 132.08 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 132.08 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 132.08 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "0250ac57-b1de-513c-9c07-4eab6a628fef"))(pin "2" (uuid "89db1c3e-8979-5b77-83bd-a5d6e1ec7b4c"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "R15") (unit 1)))))
+(wire (pts (xy 132.08 86.36) (xy 132.08 83.82)) (stroke (width 0) (type default)) (uuid "0e4fe45a-f000-5f28-8583-d23401fc2379"))
+(symbol (lib_id "power:+3V3") (at 132.08 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5a94e844-95f2-553b-933e-414a5a4ce8c9")(property "Reference" "#PWR046" (at 134.62 82.55 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 132.08 80.264 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 132.08 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f314d1e0-b3c6-569b-8f58-5e0c68b92e84"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR046") (unit 1)))))
+(wire (pts (xy 132.08 93.98) (xy 132.08 96.52)) (stroke (width 0) (type default)) (uuid "c410c162-ee99-5f49-9dfc-2021a486d5a1"))
+(global_label "I2C_SDA" (shape passive) (at 132.08 96.52 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c0f6b202-a82a-5ef3-b9f9-4663fe166abc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 96.52 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(symbol (lib_id "Device:R") (at 152.4 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "ede0f5a5-ac34-5a24-9c72-71698e0ca833")(property "Reference" "R16" (at 154.94 88.9 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 154.94 91.44 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 152.4 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 152.4 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 152.4 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "1229aaa6-3cd5-50d2-bcb4-b24b5cf963b8"))(pin "2" (uuid "2ef6e438-b898-5bfd-9155-b6e512635bb4"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "R16") (unit 1)))))
+(wire (pts (xy 152.4 86.36) (xy 152.4 83.82)) (stroke (width 0) (type default)) (uuid "e8e214cc-87d1-5170-a714-69ec31769105"))
+(symbol (lib_id "power:+3V3") (at 152.4 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7d0a3d54-5270-5e3c-80c8-afe29c0cb00a")(property "Reference" "#PWR047" (at 154.94 82.55 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 152.4 80.264 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 152.4 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 152.4 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 152.4 83.82 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "a83564f2-9ae2-5c2d-82ac-05c1010ad0fa"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR047") (unit 1)))))
+(wire (pts (xy 152.4 93.98) (xy 152.4 96.52)) (stroke (width 0) (type default)) (uuid "c46de9a2-bd10-5b5d-b000-19743036f332"))
+(global_label "I2C_SCL" (shape passive) (at 152.4 96.52 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e40dafe7-2764-5d42-82dc-7bbee9fdb669") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 152.4 96.52 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "SPARE - GPIO35/36/39 are input only, no internal pulls" (exclude_from_sim no) (at 127 116.84 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "4fa10d76-04ed-556a-abf0-d80d223b05f7"))
 (symbol (lib_id "Connector_Generic:Conn_01x06") (at 203.2 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7540548c-e3db-5eaf-9639-fb75e29e83af")(property "Reference" "J17" (at 206.248 133.858 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SPARE" (at 206.248 136.398 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 203.2 134.62 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 203.2 134.62 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 203.2 134.62 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "73ed56e0-f1e1-56e7-8768-ee56815c4473"))(pin "2" (uuid "d55c343a-f320-5431-909f-657b653cfbe1"))(pin "3" (uuid "a10db554-9cb3-515b-a9d9-19e51ff7b745"))(pin "4" (uuid "32916be5-9fe7-5e9e-a876-c7da5baa52e9"))(pin "5" (uuid "ead903e6-64c0-5d06-a186-c6fc7080160e"))(pin "6" (uuid "c8b00210-8034-5f38-9a0b-daa6fb75bfa2"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "J17") (unit 1)))))
-(wire (pts (xy 198.12 129.54) (xy 175.26 129.54)) (stroke (width 0) (type default)) (uuid "c46de9a2-bd10-5b5d-b000-19743036f332"))
-(symbol (lib_id "power:+3V3") (at 175.26 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "210f3faa-0378-572f-b255-b9ec7a30254e")(property "Reference" "#PWR056" (at 177.8 128.27 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 175.26 125.984 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "1a823b62-d599-513d-99f4-0c5a7b781594"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR056") (unit 1)))))
-(wire (pts (xy 198.12 132.08) (xy 180.34 132.08)) (stroke (width 0) (type default)) (uuid "e40dafe7-2764-5d42-82dc-7bbee9fdb669"))
-(symbol (lib_id "power:GND") (at 180.34 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "b9885b75-f67a-5779-84cc-c3c2b957e1be")(property "Reference" "#PWR057" (at 182.88 130.81 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 136.144 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3b1f90b6-f228-570b-b168-3361537e1bd1"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR057") (unit 1)))))
-(wire (pts (xy 198.12 134.62) (xy 195.58 134.62)) (stroke (width 0) (type default)) (uuid "4fa10d76-04ed-556a-abf0-d80d223b05f7"))
-(global_label "GPIO4_AUX" (shape passive) (at 195.58 134.62 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f228e779-4555-569a-af12-0fa7c24757c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 137.16) (xy 195.58 137.16)) (stroke (width 0) (type default)) (uuid "559efdb9-2093-5564-913d-3ebd52f94990"))
-(global_label "GPIO35_AUX" (shape passive) (at 195.58 137.16 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f905216f-0629-5a42-9843-8ffa82ce42b3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 137.16 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 139.7) (xy 195.58 139.7)) (stroke (width 0) (type default)) (uuid "bcf79ab3-f052-5e0f-9105-4e53145c909e"))
-(global_label "GPIO36_AUX" (shape passive) (at 195.58 139.7 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "66affe0c-b259-5879-a000-bd16a0be16bf") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 139.7 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 198.12 142.24) (xy 195.58 142.24)) (stroke (width 0) (type default)) (uuid "98a9351d-6a87-54e2-9dd1-c40590d69196"))
-(global_label "GPIO39_AUX" (shape passive) (at 195.58 142.24 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7ec0866a-4258-54a8-a084-50c80a3ab9c2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 142.24 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 129.54) (xy 175.26 129.54)) (stroke (width 0) (type default)) (uuid "f228e779-4555-569a-af12-0fa7c24757c1"))
+(symbol (lib_id "power:+3V3") (at 175.26 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1f8852d7-a92d-580b-beb6-360d217dae54")(property "Reference" "#PWR048" (at 177.8 128.27 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 175.26 125.984 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 175.26 129.54 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "2e7b325b-3597-5698-97a0-745389d65e97"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR048") (unit 1)))))
+(wire (pts (xy 198.12 132.08) (xy 180.34 132.08)) (stroke (width 0) (type default)) (uuid "559efdb9-2093-5564-913d-3ebd52f94990"))
+(symbol (lib_id "power:GND") (at 180.34 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9cac9aaf-b538-572b-a5d3-75fccd405f28")(property "Reference" "#PWR049" (at 182.88 130.81 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 180.34 136.144 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 180.34 132.08 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6f004779-0d6f-589b-a87f-8181ebea1fb3"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/746242c9-b0d6-5627-af54-4d0e2576749a" (reference "#PWR049") (unit 1)))))
+(wire (pts (xy 198.12 134.62) (xy 195.58 134.62)) (stroke (width 0) (type default)) (uuid "f905216f-0629-5a42-9843-8ffa82ce42b3"))
+(global_label "GPIO4_AUX" (shape passive) (at 195.58 134.62 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bcf79ab3-f052-5e0f-9105-4e53145c909e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 137.16) (xy 195.58 137.16)) (stroke (width 0) (type default)) (uuid "66affe0c-b259-5879-a000-bd16a0be16bf"))
+(global_label "GPIO35_AUX" (shape passive) (at 195.58 137.16 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "98a9351d-6a87-54e2-9dd1-c40590d69196") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 137.16 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 139.7) (xy 195.58 139.7)) (stroke (width 0) (type default)) (uuid "7ec0866a-4258-54a8-a084-50c80a3ab9c2"))
+(global_label "GPIO36_AUX" (shape passive) (at 195.58 139.7 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4096ddc2-c883-5f1a-87bb-24548aacca8a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 139.7 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 198.12 142.24) (xy 195.58 142.24)) (stroke (width 0) (type default)) (uuid "ec8efc9a-ba89-5f94-860a-d3ca0fc9713f"))
+(global_label "GPIO39_AUX" (shape passive) (at 195.58 142.24 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4e9ab2c3-3b4b-5f7c-94a6-0fbf5469d75d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 142.24 0) (hide yes) (effects (font (size 1.27 1.27)))))
 (embedded_fonts no)
 )

@@ -1,17 +1,17 @@
-ERC report (2026-12-25T08:00:09, Encoding UTF8)
+ERC report (2026-12-25T10:55:49, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
 
-***** Sheet /Power entry and protection/
+***** Sheet /Power inputs and fuses/
 
 ***** Sheet /ESP32 module and run/stop switch/
 
 ***** Sheet /NeoPixel level shifter and LED outputs/
 
-***** Sheet /Low-side load outputs and rail selection/
+***** Sheet /Low-side load outputs and voltage jumper/
 
-***** Sheet /Expansion: servo, audio, I2C, spare/
+***** Sheet /Expansion: audio, servo, I2C, spare/
 
  ** ERC messages: 0  Errors 0  Warnings 0
 

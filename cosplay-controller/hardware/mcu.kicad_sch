@@ -1,5 +1,5 @@
 (kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "391daf0a-f9ea-5bb9-a93f-b513272c83b4") (paper "A4")
-(title_block (title "ESP32 module and run/stop switch") (company "Cosplay Prop Controller") (date "2026-12-25") (rev "0.1") (comment 1 "PRELIMINARY - not released for fabrication"))
+(title_block (title "ESP32 module and run/stop switch") (company "Cosplay Prop Controller") (date "2026-12-25") (rev "0.2") (comment 1 "PRELIMINARY - not released for fabrication"))
 (lib_symbols (symbol "Connector:Screw_Terminal_01x02"
 		(pin_names
 			(offset 1.016)
@@ -159,163 +159,6 @@
 			(circle
 				(center 0 -2.54)
 				(radius 0.635)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	) (symbol "Connector_Generic:Conn_01x02"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 0 -5.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Conn_01x02_1_1"
-			(rectangle
-				(start -1.27 1.27)
-				(end 1.27 -3.81)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -2.413)
-				(end 0 -2.667)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -831,171 +674,6 @@
 			)
 		)
 		(embedded_fonts no)
-	) (symbol "Jumper:Jumper_2_Open"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "JP"
-			(at 0 2.794 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Open"
-			(at 0 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "Jumper SPST"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Jumper_2_Open_0_0"
-			(circle
-				(center -2.032 0)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.032 0)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "Jumper_2_Open_0_1"
-			(arc
-				(start -1.524 1.27)
-				(mid 0 1.778)
-				(end 1.524 1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "Jumper_2_Open_1_1"
-			(pin passive line
-				(at -5.08 0 0)
-				(length 2.54)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 5.08 0 180)
-				(length 2.54)
-				(name "B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
 	) (symbol "cosplay:ESP32_DEVKIT_V1_30P" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "U" (at -12.7 21.59 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "ESP32_DEVKIT_V1_30P" (at -12.7 -22.86 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "cosplay:DOIT_ESP32_DEVKIT_V1_30P_DualRow" (at 0 -25.4 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://www.circuitstate.com/wp-content/uploads/2022/12/ESP32-DevKit-V1-Pinout-r0.1-CIRCUITSTATE-Electronics.pdf" (at 0 -27.94 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "DOIT ESP32 DEVKIT V1, 30-pin, antenna up, USB down. Pads L1/R1 are at the USB end" (at 0 -30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "ESP32_DEVKIT_V1_30P_0_1" (rectangle (start -12.7 20.32) (end 12.7 -20.32) (stroke (width 0.254) (type default)) (fill (type background))) (text "ANTENNA" (at 0 18.542 0) (effects (font (size 1.27 1.27)))) (text "USB" (at 0 -18.542 0) (effects (font (size 1.27 1.27)))))(symbol "ESP32_DEVKIT_V1_30P_1_1"(pin passive line (at -17.78 -17.78 0) (length 5.08) (name "VIN" (effects (font (size 1.27 1.27)))) (number "L1" (effects (font (size 1.27 1.27)))))(pin power_in line (at -17.78 -15.24 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "L2" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 -12.7 0) (length 5.08) (name "D13" (effects (font (size 1.27 1.27)))) (number "L3" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 -10.16 0) (length 5.08) (name "D12" (effects (font (size 1.27 1.27)))) (number "L4" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 -7.62 0) (length 5.08) (name "D14" (effects (font (size 1.27 1.27)))) (number "L5" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 -5.08 0) (length 5.08) (name "D27" (effects (font (size 1.27 1.27)))) (number "L6" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 -2.54 0) (length 5.08) (name "D26" (effects (font (size 1.27 1.27)))) (number "L7" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 0 0) (length 5.08) (name "D25" (effects (font (size 1.27 1.27)))) (number "L8" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 2.54 0) (length 5.08) (name "D33" (effects (font (size 1.27 1.27)))) (number "L9" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -17.78 5.08 0) (length 5.08) (name "D32" (effects (font (size 1.27 1.27)))) (number "L10" (effects (font (size 1.27 1.27)))))(pin input line (at -17.78 7.62 0) (length 5.08) (name "D35" (effects (font (size 1.27 1.27)))) (number "L11" (effects (font (size 1.27 1.27)))))(pin input line (at -17.78 10.16 0) (length 5.08) (name "D34" (effects (font (size 1.27 1.27)))) (number "L12" (effects (font (size 1.27 1.27)))))(pin input line (at -17.78 12.7 0) (length 5.08) (name "VN/D39" (effects (font (size 1.27 1.27)))) (number "L13" (effects (font (size 1.27 1.27)))))(pin input line (at -17.78 15.24 0) (length 5.08) (name "VP/D36" (effects (font (size 1.27 1.27)))) (number "L14" (effects (font (size 1.27 1.27)))))(pin input line (at -17.78 17.78 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "L15" (effects (font (size 1.27 1.27)))))(pin power_out line (at 17.78 -17.78 180) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)))) (number "R1" (effects (font (size 1.27 1.27)))))(pin passive line (at 17.78 -15.24 180) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "R2" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 -12.7 180) (length 5.08) (name "D15" (effects (font (size 1.27 1.27)))) (number "R3" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 -10.16 180) (length 5.08) (name "D2" (effects (font (size 1.27 1.27)))) (number "R4" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 -7.62 180) (length 5.08) (name "D4" (effects (font (size 1.27 1.27)))) (number "R5" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 -5.08 180) (length 5.08) (name "RX2/D16" (effects (font (size 1.27 1.27)))) (number "R6" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 -2.54 180) (length 5.08) (name "TX2/D17" (effects (font (size 1.27 1.27)))) (number "R7" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 0 180) (length 5.08) (name "D5" (effects (font (size 1.27 1.27)))) (number "R8" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 2.54 180) (length 5.08) (name "D18" (effects (font (size 1.27 1.27)))) (number "R9" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 5.08 180) (length 5.08) (name "D19" (effects (font (size 1.27 1.27)))) (number "R10" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 7.62 180) (length 5.08) (name "D21" (effects (font (size 1.27 1.27)))) (number "R11" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 10.16 180) (length 5.08) (name "RX0/D3" (effects (font (size 1.27 1.27)))) (number "R12" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 12.7 180) (length 5.08) (name "TX0/D1" (effects (font (size 1.27 1.27)))) (number "R13" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 15.24 180) (length 5.08) (name "D22" (effects (font (size 1.27 1.27)))) (number "R14" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at 17.78 17.78 180) (length 5.08) (name "D23" (effects (font (size 1.27 1.27)))) (number "R15" (effects (font (size 1.27 1.27))))))) (symbol "power:+3V3"
 		(power global)
 		(pin_numbers
@@ -1248,6 +926,120 @@
 			)
 		)
 		(embedded_fonts no)
+	) (symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
 	))
 (symbol (lib_id "cosplay:ESP32_DEVKIT_V1_30P") (at 167.64 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1a44571b-35cc-5d30-b13d-32a117d86b19")(property "Reference" "U1" (at 154.94 39.116 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "DOIT ESP32 DEVKIT V1 (30-pin)" (at 154.94 83.058 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "cosplay:DOIT_ESP32_DEVKIT_V1_30P_DualRow" (at 167.64 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://www.circuitstate.com/wp-content/uploads/2022/12/ESP32-DevKit-V1-Pinout-r0.1-CIRCUITSTATE-Electronics.pdf" (at 167.64 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "DOIT ESP32 DEVKIT V1, 30-pin, antenna up, USB down. Pads L1/R1 are at the USB end" (at 167.64 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Note" "Socketed on 2x 1x15 female headers" (at 167.64 60.96 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "L1" (uuid "70cb2c8f-1ee8-58b0-998b-cf6408dbba4d"))(pin "L2" (uuid "ad729f86-5563-502c-b9c3-16b3e6c20a22"))(pin "L3" (uuid "51a37ed8-48a0-54a5-9c51-c28b269be2bb"))(pin "L4" (uuid "6b4c5ef2-632d-55f5-8972-d09555381bb5"))(pin "L5" (uuid "99556023-aea2-5b7f-8157-37141b90a0bd"))(pin "L6" (uuid "e2216218-056b-5384-ae8f-94f27a447546"))(pin "L7" (uuid "0a1ff447-045c-5581-bc1d-d62972b20b72"))(pin "L8" (uuid "bb964522-9586-541a-97e9-bc00aac0bd43"))(pin "L9" (uuid "96712506-6b88-5358-bcea-f13b1c10266d"))(pin "L10" (uuid "c9f7b922-5761-52d5-916e-ba10cd99fbac"))(pin "L11" (uuid "6b3d0443-a4c9-5f42-ad72-c3ee318e648c"))(pin "L12" (uuid "753e4baa-4cc3-5c6e-82c4-0a592353fa7d"))(pin "L13" (uuid "4bc23917-7c56-5a8c-b868-0d657596e4fd"))(pin "L14" (uuid "7b77f103-b6b1-5ce0-83b8-c2c2b7ca07ad"))(pin "L15" (uuid "a5d760e9-f147-54aa-be42-fe26fe6172bd"))(pin "R1" (uuid "ab8f6830-c649-5b94-9b8d-923e7e1ce163"))(pin "R2" (uuid "4ae5232f-d237-5cb5-9271-f51318438b80"))(pin "R3" (uuid "cbae2124-2465-54d8-b90b-4f0894da8701"))(pin "R4" (uuid "0c4742aa-5b28-571d-b6ff-e78169d7b551"))(pin "R5" (uuid "1bd63f46-2ba8-5769-83c3-60ad58ab2738"))(pin "R6" (uuid "367721ad-3966-5f4b-9b70-8e80d741bf89"))(pin "R7" (uuid "5aa95cf6-b88b-5047-b87d-9c90e12d3f37"))(pin "R8" (uuid "749e38d5-93c9-5b8b-a1ed-e5186cf53d91"))(pin "R9" (uuid "71cc7d01-c5b4-58c6-9813-5e091385b01c"))(pin "R10" (uuid "0cfb088f-50e4-506d-8d8a-bf7d927afc53"))(pin "R11" (uuid "e69b4bc0-d3d7-5bd5-abe1-26021fc6acd3"))(pin "R12" (uuid "a36b4590-7c25-5c85-ac72-68438e837e2d"))(pin "R13" (uuid "8a9edf66-5630-514a-8996-b1d24b45002c"))(pin "R14" (uuid "e7325f9d-b7c9-54ed-9743-7acb2f1e567d"))(pin "R15" (uuid "7b934054-480c-5af6-872e-76417f8c3081"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "U1") (unit 1)))))
 (wire (pts (xy 149.86 78.74) (xy 144.78 78.74)) (stroke (width 0) (type default)) (uuid "a8320941-657a-5e78-ae17-0b466fa319a0"))
@@ -1303,46 +1095,37 @@
 (global_label "I2C_SCL" (shape passive) (at 190.5 45.72 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4c8b4c39-1908-5be3-9cd2-b662b948b19c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 45.72 0) (hide yes) (effects (font (size 1.27 1.27)))))
 (wire (pts (xy 185.42 43.18) (xy 190.5 43.18)) (stroke (width 0) (type default)) (uuid "d21bb41f-6686-5a37-87db-0a92e5b2408c"))
 (global_label "AUDIO_DOUT" (shape passive) (at 190.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c2f5148a-160e-55a7-a8be-cb2fce631623") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 43.18 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(text "No-connect: EN, GPIO1/3 (USB UART), GPIO2/5/12/15 (boot straps).\nFootprint takes 25.40 mm or 22.86 mm row spacing.\nNever power USB and VIN together: unplug the module to program it." (exclude_from_sim no) (at 132.08 101.6 0) (effects (font (size 1.3 1.3)) (justify left top)) (uuid "a4f28aaa-5c84-5319-a3d1-600fc7d06f89"))
-(text "CONTROLLER SUPPLY AND SERVICE LINK" (exclude_from_sim no) (at 15.24 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "5e33f683-1b06-557c-a2a6-41f14862e685"))
-(global_label "+5V_BUS" (shape passive) (at 22.86 30.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dc7ed798-48cf-5fc3-bc8d-713cbc34c91b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 22.86 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(symbol (lib_id "Jumper:Jumper_2_Open") (at 33.02 30.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "820669f0-a366-5fe4-8c83-d45ac381df00")(property "Reference" "JP1" (at 33.02 25.908 0) (effects (font (size 1.27 1.27))))(property "Value" "ESP 5V LINK" (at 33.02 33.02 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 33.02 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 33.02 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Jumper, 2-pole, open" (at 33.02 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Note" "2.54 mm shunt rated 2 A or more" (at 33.02 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3f56c8df-38ac-590c-afa6-b6bd95e7c04d"))(pin "2" (uuid "872595a4-930e-5fef-8114-b7d9f3bfc3b3"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "JP1") (unit 1)))))
-(wire (pts (xy 22.86 30.48) (xy 27.94 30.48)) (stroke (width 0) (type default)) (uuid "7d553a53-6361-5223-af4f-68bcfc42d49f"))
-(wire (pts (xy 38.1 30.48) (xy 45.72 30.48)) (stroke (width 0) (type default)) (uuid "b4089847-b57c-5cc1-b377-91219e3afa04"))
-(wire (pts (xy 45.72 30.48) (xy 58.42 30.48)) (stroke (width 0) (type default)) (uuid "fb2280ed-4127-5b0f-80a0-4fe409605d27"))
-(wire (pts (xy 58.42 30.48) (xy 66.04 30.48)) (stroke (width 0) (type default)) (uuid "11eef193-8a34-5073-a64f-3872256c315e"))
-(junction (at 45.72 30.48) (diameter 0) (color 0 0 0 0) (uuid "4b1e335c-44c2-5640-9c22-5be525313020"))
-(junction (at 58.42 30.48) (diameter 0) (color 0 0 0 0) (uuid "ce175c08-aa84-56a8-8fce-b13cb90ad548"))
-(global_label "VIN_ESP" (shape passive) (at 66.04 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6445f96e-2b7c-5d48-a5b8-f78461481870") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 66.04 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(symbol (lib_id "Device:C_Polarized") (at 45.72 34.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b13bf39d-8b6b-5930-9300-7e6236460669")(property "Reference" "C5" (at 48.768 33.274 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100u 16V" (at 48.768 35.814 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm" (at 45.72 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Polarized capacitor" (at 45.72 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "57b7576c-6aae-5c7d-8cd4-454257cfcd15"))(pin "2" (uuid "bc8aa94f-d1b9-58f0-9881-44f4a16b1e45"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C5") (unit 1)))))
-(symbol (lib_id "Device:C") (at 58.42 34.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9ec2200c-806b-5486-922b-d28504dcb781")(property "Reference" "C6" (at 61.468 33.274 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100n 50V" (at 61.468 35.814 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 58.42 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 58.42 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Unpolarized capacitor" (at 58.42 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "aab6d613-ee27-5428-aa7b-6958c4e433cc"))(pin "2" (uuid "58bbfc22-454d-56b0-9c32-05fd013fac28"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C6") (unit 1)))))
-(symbol (lib_id "power:GND") (at 45.72 38.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c422c948-1a08-558f-9a9c-d864fc4153d7")(property "Reference" "#PWR014" (at 48.26 36.83 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 45.72 42.164 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 45.72 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "d8407b61-9ebb-59a2-8c0a-730fb4b03a06"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR014") (unit 1)))))
-(symbol (lib_id "power:GND") (at 58.42 38.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "28b6d02d-6e0a-52c5-9a0e-cace55968155")(property "Reference" "#PWR015" (at 60.96 36.83 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 58.42 42.164 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 58.42 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 58.42 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 58.42 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "a27ea905-2a0a-53f7-9efa-562edc6db362"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR015") (unit 1)))))
-(text "RUN / STOP SWITCH (closed = RUN, open or unplugged = OFF)" (exclude_from_sim no) (at 15.24 68.58 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "ffa77eff-6a81-51dc-a53c-f4b303bf816c"))
-(symbol (lib_id "power:+3V3") (at 45.72 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "27d02d66-31fe-549e-8a99-efb7187c3376")(property "Reference" "#PWR016" (at 48.26 80.01 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 45.72 77.724 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 81.28 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 81.28 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 45.72 81.28 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f0779b14-df23-5cb5-95ea-8cc38bb13601"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR016") (unit 1)))))
-(wire (pts (xy 45.72 81.28) (xy 45.72 83.82)) (stroke (width 0) (type default)) (uuid "27c262e1-382e-56d8-8199-edfebd045726"))
-(symbol (lib_id "Device:R") (at 45.72 87.63 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6f843476-bed2-5146-b360-778a23a18bae")(property "Reference" "R13" (at 48.26 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10k" (at 48.26 88.9 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 45.72 87.63 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 87.63 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 45.72 87.63 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "20969b7f-adb7-5bce-847a-5ebea17bbd0f"))(pin "2" (uuid "788c785e-0633-50ab-9ade-18601270759e"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "R13") (unit 1)))))
-(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 22.86 91.44 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dc2f7a11-3cf3-5e3e-adb8-ba6c95d85a1e")(property "Reference" "J12" (at 22.86 85.852 0) (effects (font (size 1.27 1.27))))(property "Value" "RUN SWITCH" (at 22.86 87.884 0) (effects (font (size 1.27 1.27))))(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 22.86 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 22.86 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 22.86 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "498cdf92-fe20-5571-ae80-a7d23010c544"))(pin "2" (uuid "f2f49893-91a5-510c-b644-834b2f743e27"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "J12") (unit 1)))))
-(wire (pts (xy 27.94 93.98) (xy 30.48 93.98)) (stroke (width 0) (type default)) (uuid "c192b159-0612-5ecd-a82b-344289c089d2"))
-(symbol (lib_id "power:GND") (at 30.48 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "db1c6734-9ad7-5d29-ad17-9ed03c90b146")(property "Reference" "#PWR017" (at 33.02 92.71 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 30.48 98.044 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.48 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 30.48 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 30.48 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "809b629b-8bbf-517d-a90c-ec4c8db07876"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR017") (unit 1)))))
-(symbol (lib_id "Connector_Generic:Conn_01x02") (at 22.86 111.76 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "41fff420-49fa-59ff-b837-dd6010ea5c21")(property "Reference" "J18" (at 22.86 106.172 0) (effects (font (size 1.27 1.27))))(property "Value" "SWITCH ALT (XH)" (at 22.86 108.204 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical" (at 22.86 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 22.86 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 22.86 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "383451a8-15ae-5454-83e1-d6b9753bedc4"))(pin "2" (uuid "a5a4cdde-823a-549f-81a6-2dc4699673ce"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "J18") (unit 1)))))
-(wire (pts (xy 27.94 114.3) (xy 30.48 114.3)) (stroke (width 0) (type default)) (uuid "9e4f96eb-12f3-54da-99b7-445d094f8f9f"))
-(symbol (lib_id "power:GND") (at 30.48 114.3 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "57770dc9-6321-56d0-8a24-0f66bcb5093d")(property "Reference" "#PWR018" (at 33.02 113.03 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 30.48 118.364 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.48 114.3 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 30.48 114.3 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 30.48 114.3 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "68afe90b-d575-52f1-9f6c-21faa6d81ab8"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR018") (unit 1)))))
-(wire (pts (xy 27.94 91.44) (xy 35.56 91.44)) (stroke (width 0) (type default)) (uuid "7d4f4196-299f-5b1f-bd2c-f19c2a829b39"))
-(wire (pts (xy 35.56 91.44) (xy 45.72 91.44)) (stroke (width 0) (type default)) (uuid "91e7feac-4b0a-5132-84c7-1d5427670e74"))
-(wire (pts (xy 45.72 91.44) (xy 50.8 91.44)) (stroke (width 0) (type default)) (uuid "e1cec0c4-3fdf-5ef7-841a-e1bf8f176096"))
-(wire (pts (xy 35.56 91.44) (xy 35.56 111.76)) (stroke (width 0) (type default)) (uuid "8f46f4a7-b884-5dd5-ac7c-fae1f8eb2f8b"))
-(wire (pts (xy 35.56 111.76) (xy 27.94 111.76)) (stroke (width 0) (type default)) (uuid "f376d698-e7f6-5e34-ace2-4b16d94b64ff"))
-(junction (at 35.56 91.44) (diameter 0) (color 0 0 0 0) (uuid "417aa2e0-3a14-5f6a-acea-c72fe97469c0"))
-(junction (at 45.72 91.44) (diameter 0) (color 0 0 0 0) (uuid "5afba876-1d2b-5835-9e1b-08862dce6e7d"))
-(symbol (lib_id "Device:C") (at 45.72 95.25 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5dcec900-0dc6-5040-b55f-e4c08eb57b0a")(property "Reference" "C16" (at 48.768 94.234 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100n 50V" (at 48.768 96.774 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 45.72 95.25 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 95.25 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Unpolarized capacitor" (at 45.72 95.25 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "cd6e3ef4-6c98-5c4c-ad42-27ec5d921a8b"))(pin "2" (uuid "f3ae37c3-b1e1-5977-a6b6-f9ce11db94cd"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C16") (unit 1)))))
-(symbol (lib_id "power:GND") (at 45.72 99.06 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "dcf84f22-ed26-5dd2-ba41-54f79597c152")(property "Reference" "#PWR019" (at 48.26 97.79 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 45.72 103.124 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 45.72 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "4d60327c-59be-55f2-a162-fa013ee677d4"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR019") (unit 1)))))
-(symbol (lib_id "Device:R") (at 57.15 91.44 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1afc9fb1-032a-5c86-8726-ed49ead983ce")(property "Reference" "R14" (at 57.15 88.9 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 57.15 93.98 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 57.15 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 57.15 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 57.15 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "8fa6bef8-7321-53e5-914f-659a3a21a12a"))(pin "2" (uuid "177f395c-0112-5f95-8688-cc16ece5cb32"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "R14") (unit 1)))))
-(wire (pts (xy 50.8 91.44) (xy 53.34 91.44)) (stroke (width 0) (type default)) (uuid "feb5c2d4-44d6-573a-a96b-e21fc3de4ea5"))
-(wire (pts (xy 60.96 91.44) (xy 63.5 91.44)) (stroke (width 0) (type default)) (uuid "c936fede-f1d9-5bb8-ae57-c49483e0972e"))
-(global_label "SWITCH_N" (shape passive) (at 63.5 91.44 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ff59b7a3-6591-5475-acd0-3b16f851e770") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 63.5 91.44 0) (hide yes) (effects (font (size 1.27 1.27)))))
-(wire (pts (xy 50.8 91.44) (xy 50.8 104.14)) (stroke (width 0) (type default)) (uuid "686c3bb2-910f-5f73-9489-bd54eedced61"))
-(junction (at 50.8 91.44) (diameter 0) (color 0 0 0 0) (uuid "0349023c-3895-5149-bd45-5e6a7572efaf"))
-(global_label "SW_NODE" (shape passive) (at 50.8 104.14 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "80acd48f-5a1f-5473-910f-9a407d88e2c2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 104.14 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "No-connect: EN, GPIO1/3 (USB UART), GPIO2/5/12/15 (boot straps).\nFootprint takes 25.40 mm or 22.86 mm row spacing.\nVIN is an OUTPUT when USB is connected: 5 V minus the module diode." (exclude_from_sim no) (at 132.08 101.6 0) (effects (font (size 1.3 1.3)) (justify left top)) (uuid "a4f28aaa-5c84-5319-a3d1-600fc7d06f89"))
+(text "MODULE 5 V (USB in, or external 5 V back through F3)" (exclude_from_sim no) (at 15.24 17.78 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "5e33f683-1b06-557c-a2a6-41f14862e685"))
+(global_label "VIN_ESP" (shape passive) (at 27.94 30.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dc7ed798-48cf-5fc3-bc8d-713cbc34c91b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 30.48 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 27.94 30.48) (xy 40.64 30.48)) (stroke (width 0) (type default)) (uuid "7d553a53-6361-5223-af4f-68bcfc42d49f"))
+(wire (pts (xy 40.64 30.48) (xy 55.88 30.48)) (stroke (width 0) (type default)) (uuid "b4089847-b57c-5cc1-b377-91219e3afa04"))
+(wire (pts (xy 55.88 30.48) (xy 71.12 30.48)) (stroke (width 0) (type default)) (uuid "fb2280ed-4127-5b0f-80a0-4fe409605d27"))
+(junction (at 40.64 30.48) (diameter 0) (color 0 0 0 0) (uuid "11eef193-8a34-5073-a64f-3872256c315e"))
+(junction (at 55.88 30.48) (diameter 0) (color 0 0 0 0) (uuid "4b1e335c-44c2-5640-9c22-5be525313020"))
+(symbol (lib_id "power:PWR_FLAG") (at 71.12 30.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "8d552e3f-ba9d-5ec0-974c-bdeec2277999")(property "Reference" "#FLG02" (at 73.66 29.21 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PWR_FLAG" (at 71.12 26.416 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 71.12 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 71.12 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Special symbol for telling ERC where power comes from" (at 71.12 30.48 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "ae17df66-4d51-5ea7-b464-1956a8e143a3"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#FLG02") (unit 1)))))
+(symbol (lib_id "Device:C_Polarized") (at 40.64 34.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b13bf39d-8b6b-5930-9300-7e6236460669")(property "Reference" "C5" (at 43.688 33.274 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100u 16V" (at 43.688 35.814 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm" (at 40.64 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 40.64 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Polarized capacitor" (at 40.64 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "57b7576c-6aae-5c7d-8cd4-454257cfcd15"))(pin "2" (uuid "bc8aa94f-d1b9-58f0-9881-44f4a16b1e45"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C5") (unit 1)))))
+(symbol (lib_id "Device:C") (at 55.88 34.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9ec2200c-806b-5486-922b-d28504dcb781")(property "Reference" "C6" (at 58.928 33.274 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100n 50V" (at 58.928 35.814 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 55.88 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 55.88 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Unpolarized capacitor" (at 55.88 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "aab6d613-ee27-5428-aa7b-6958c4e433cc"))(pin "2" (uuid "58bbfc22-454d-56b0-9c32-05fd013fac28"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C6") (unit 1)))))
+(symbol (lib_id "power:GND") (at 40.64 38.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c422c948-1a08-558f-9a9c-d864fc4153d7")(property "Reference" "#PWR014" (at 43.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 40.64 42.164 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 40.64 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 40.64 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 40.64 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "d8407b61-9ebb-59a2-8c0a-730fb4b03a06"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR014") (unit 1)))))
+(symbol (lib_id "power:GND") (at 55.88 38.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "28b6d02d-6e0a-52c5-9a0e-cace55968155")(property "Reference" "#PWR015" (at 58.42 36.83 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 55.88 42.164 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 55.88 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 55.88 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 55.88 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "a27ea905-2a0a-53f7-9efa-562edc6db362"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR015") (unit 1)))))
+(text "RUN / STOP SWITCH - signal only (closed = RUN, open or unplugged = OFF)" (exclude_from_sim no) (at 15.24 60.96 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "ce175c08-aa84-56a8-8fce-b13cb90ad548"))
+(symbol (lib_id "power:+3V3") (at 45.72 76.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "27d02d66-31fe-549e-8a99-efb7187c3376")(property "Reference" "#PWR016" (at 48.26 74.93 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "+3V3" (at 45.72 72.644 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"+3V3\"" (at 45.72 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f0779b14-df23-5cb5-95ea-8cc38bb13601"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR016") (unit 1)))))
+(wire (pts (xy 45.72 76.2) (xy 45.72 78.74)) (stroke (width 0) (type default)) (uuid "6445f96e-2b7c-5d48-a5b8-f78461481870"))
+(symbol (lib_id "Device:R") (at 45.72 82.55 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6f843476-bed2-5146-b360-778a23a18bae")(property "Reference" "R13" (at 48.26 81.28 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10k" (at 48.26 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 45.72 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 45.72 82.55 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "20969b7f-adb7-5bce-847a-5ebea17bbd0f"))(pin "2" (uuid "788c785e-0633-50ab-9ade-18601270759e"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "R13") (unit 1)))))
+(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 22.86 86.36 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dc2f7a11-3cf3-5e3e-adb8-ba6c95d85a1e")(property "Reference" "J12" (at 22.86 80.772 0) (effects (font (size 1.27 1.27))))(property "Value" "RUN SWITCH" (at 22.86 82.804 0) (effects (font (size 1.27 1.27))))(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 22.86 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 22.86 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 22.86 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "498cdf92-fe20-5571-ae80-a7d23010c544"))(pin "2" (uuid "f2f49893-91a5-510c-b644-834b2f743e27"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "J12") (unit 1)))))
+(wire (pts (xy 27.94 88.9) (xy 30.48 88.9)) (stroke (width 0) (type default)) (uuid "ffa77eff-6a81-51dc-a53c-f4b303bf816c"))
+(symbol (lib_id "power:GND") (at 30.48 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "db1c6734-9ad7-5d29-ad17-9ed03c90b146")(property "Reference" "#PWR017" (at 33.02 87.63 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 30.48 92.964 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.48 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 30.48 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 30.48 88.9 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "809b629b-8bbf-517d-a90c-ec4c8db07876"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR017") (unit 1)))))
+(wire (pts (xy 27.94 86.36) (xy 35.56 86.36)) (stroke (width 0) (type default)) (uuid "27c262e1-382e-56d8-8199-edfebd045726"))
+(wire (pts (xy 35.56 86.36) (xy 45.72 86.36)) (stroke (width 0) (type default)) (uuid "c192b159-0612-5ecd-a82b-344289c089d2"))
+(wire (pts (xy 45.72 86.36) (xy 53.34 86.36)) (stroke (width 0) (type default)) (uuid "9e4f96eb-12f3-54da-99b7-445d094f8f9f"))
+(junction (at 35.56 86.36) (diameter 0) (color 0 0 0 0) (uuid "7d4f4196-299f-5b1f-bd2c-f19c2a829b39"))
+(junction (at 45.72 86.36) (diameter 0) (color 0 0 0 0) (uuid "91e7feac-4b0a-5132-84c7-1d5427670e74"))
+(symbol (lib_id "Device:C") (at 45.72 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5dcec900-0dc6-5040-b55f-e4c08eb57b0a")(property "Reference" "C16" (at 48.768 89.154 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100n 50V" (at 48.768 91.694 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 45.72 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Unpolarized capacitor" (at 45.72 90.17 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "cd6e3ef4-6c98-5c4c-ad42-27ec5d921a8b"))(pin "2" (uuid "f3ae37c3-b1e1-5977-a6b6-f9ce11db94cd"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "C16") (unit 1)))))
+(symbol (lib_id "power:GND") (at 45.72 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "57770dc9-6321-56d0-8a24-0f66bcb5093d")(property "Reference" "#PWR018" (at 48.26 92.71 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "GND" (at 45.72 98.044 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 45.72 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 45.72 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "68afe90b-d575-52f1-9f6c-21faa6d81ab8"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "#PWR018") (unit 1)))))
+(symbol (lib_id "Device:R") (at 57.15 86.36 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1afc9fb1-032a-5c86-8726-ed49ead983ce")(property "Reference" "R14" (at 57.15 83.82 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 57.15 88.9 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 57.15 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 57.15 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Resistor" (at 57.15 86.36 0) (hide yes) (effects (font (size 1.27 1.27))))(pin "1" (uuid "8fa6bef8-7321-53e5-914f-659a3a21a12a"))(pin "2" (uuid "177f395c-0112-5f95-8688-cc16ece5cb32"))(instances (project "cosplay-controller" (path "/50538bad-bb49-56b1-9ea6-23cbb0852459/b10ae13c-db81-5239-b216-eeece45d774a" (reference "R14") (unit 1)))))
+(wire (pts (xy 60.96 86.36) (xy 66.04 86.36)) (stroke (width 0) (type default)) (uuid "e1cec0c4-3fdf-5ef7-841a-e1bf8f176096"))
+(global_label "SWITCH_N" (shape passive) (at 66.04 86.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f46f4a7-b884-5dd5-ac7c-fae1f8eb2f8b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 66.04 86.36 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 35.56 86.36) (xy 35.56 83.82)) (stroke (width 0) (type default)) (uuid "f376d698-e7f6-5e34-ace2-4b16d94b64ff"))
+(global_label "SW_NODE" (shape passive) (at 35.56 83.82 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "417aa2e0-3a14-5f6a-acea-c72fe97469c0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 35.56 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
 (embedded_fonts no)
 )
